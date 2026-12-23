@@ -391,7 +391,7 @@ export const blogPosts: BlogPost[] = [
     {
         slug: 'pcos-diet-plan-basics-that-actually-work',
         title: 'PCOS Diet Plan Basics That Actually Work for Hormonal Balance',
-        seoTitle: 'PCOS Diet Plan Online | Nutrition Coaching',
+        seoTitle: 'PCOS Diet Plan: Foods, Meal Timing & Tips | Dietrix Fit',
         seoDescription:
             'Learn PCOS diet plan basics with meal timing, insulin-friendly foods, protein, fiber, and habit strategies for hormonal balance and cravings naturally.',
         category: 'Health Conditions',
@@ -465,7 +465,7 @@ export const blogPosts: BlogPost[] = [
     {
         slug: 'simple-weekly-diet-planning-for-busy-professionals',
         title: 'Simple Weekly Diet Planning Framework for Busy Professionals',
-        seoTitle: 'Weekly Diet Planning for Busy Professionals',
+        seoTitle: 'Weekly Meal Plan for Busy Professionals | Dietrix Fit',
         seoDescription:
             'Use a realistic weekly diet planning system for busy professionals who want healthy eating without spending hours in the kitchen every week at home.',
         category: 'Diet Plans',
@@ -539,7 +539,7 @@ export const blogPosts: BlogPost[] = [
     {
         slug: 'diabetes-friendly-plate-method-for-busy-families',
         title: 'Diabetes-Friendly Plate Method for Busy Families',
-        seoTitle: 'Diabetes-Friendly Plate Method | Online Nutritionist',
+        seoTitle: 'Diabetes Plate Method: Easy Family Meals | Dietrix Fit',
         seoDescription:
             'Learn a diabetes-friendly plate method for family meals, blood sugar stability, portion control, and easier weekly nutrition decisions at home safely.',
         category: 'Health Conditions',
@@ -605,7 +605,7 @@ export const blogPosts: BlogPost[] = [
     {
         slug: 'gut-health-meal-rhythm-for-bloating-relief',
         title: 'Gut Health Meal Rhythm for Bloating Relief',
-        seoTitle: 'Gut Health Meal Rhythm for Bloating Relief',
+        seoTitle: 'Diet for Bloating: Gut Health Meal Plan | Dietrix Fit',
         seoDescription:
             'Use meal timing, fiber progression, hydration, and symptom tracking to support better digestion and reduce bloating with calm daily structure at home.',
         category: 'Diet Plans',
@@ -671,7 +671,7 @@ export const blogPosts: BlogPost[] = [
     {
         slug: 'ramadan-nutrition-plan-for-energy-and-fat-loss',
         title: 'Ramadan Nutrition Plan for Energy and Fat Loss',
-        seoTitle: 'Ramadan Nutrition Plan for Energy and Fat Loss',
+        seoTitle: 'Ramadan Diet Plan for Energy & Fat Loss | Dietrix Fit',
         seoDescription:
             'Build a balanced Ramadan nutrition plan for suhoor, iftar, hydration, energy, digestion, and sustainable fat-loss support without rebound cravings daily.',
         category: 'Weight Loss',
@@ -737,7 +737,7 @@ export const blogPosts: BlogPost[] = [
     {
         slug: 'heart-healthy-diet-plan-for-cholesterol-and-blood-pressure',
         title: 'Heart-Healthy Diet Plan for Cholesterol and Blood Pressure Control',
-        seoTitle: 'Heart-Healthy Diet Plan Online | Dietrix Fit',
+        seoTitle: 'Diet Plan for Cholesterol & Blood Pressure | Dietrix Fit',
         seoDescription:
             'Build a heart-healthy diet plan that lowers LDL cholesterol and blood pressure with fiber, healthy fats, sodium control, and sustainable meal structure.',
         category: 'Health Conditions',
@@ -810,7 +810,7 @@ export const blogPosts: BlogPost[] = [
     {
         slug: 'thyroid-friendly-nutrition-for-hypothyroidism',
         title: 'Thyroid-Friendly Nutrition: What to Eat for Hypothyroidism',
-        seoTitle: 'Thyroid-Friendly Diet Plan | Dietrix Fit',
+        seoTitle: 'Hypothyroidism Diet Plan: What to Eat | Dietrix Fit',
         seoDescription:
             'Learn thyroid-friendly nutrition for hypothyroidism — iodine, selenium, and iron-aware meal planning, medication timing, and foods that support energy.',
         category: 'Health Conditions',
@@ -883,7 +883,7 @@ export const blogPosts: BlogPost[] = [
     {
         slug: 'sports-nutrition-basics-for-strength-training-and-recovery',
         title: 'Sports Nutrition Basics for Strength Training and Recovery',
-        seoTitle: 'Sports Nutrition Coaching Online | Dietrix Fit',
+        seoTitle: 'Nutrition for Strength Training & Recovery | Dietrix Fit',
         seoDescription:
             'Sports nutrition basics for strength training — protein targets, pre and post-workout meals, hydration, and recovery nutrition that actually moves the needle.',
         category: 'Diet Plans',
@@ -956,7 +956,7 @@ export const blogPosts: BlogPost[] = [
     {
         slug: 'plant-based-weight-loss-meal-plan-for-beginners',
         title: 'Plant-Based Weight Loss: A Practical Meal Plan for Beginners',
-        seoTitle: 'Plant-Based Weight Loss Plan | Dietrix Fit',
+        seoTitle: 'Plant-Based Weight Loss Meal Plan | Dietrix Fit',
         seoDescription:
             'A practical plant-based weight loss meal plan for beginners covering protein sources, meal structure, and common mistakes that stall fat loss.',
         category: 'Weight Loss',

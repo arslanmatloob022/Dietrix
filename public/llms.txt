@@ -1,49 +1,51 @@
 # Dietrix Fit
 
-Dietrix Fit is a global online nutrition platform led by Dn. Rimsha Naseer, Certified Clinical Nutritionist.
+> Dietrix Fit is a 100% online nutrition practice led by Dn. Rimsha Naseer, Certified Clinical Nutritionist (M.Sc. Clinical Nutrition, Certified Diabetes Educator, PCOS & Hormonal Health Specialist, Sports Nutrition Foundation Credential; 9+ years experience). It provides personalized diet plans and 1-on-1 online nutrition consultations for weight loss, PCOS, diabetes, thyroid, heart health, gut health and sports nutrition, for clients in Pakistan and worldwide.
 
-Primary URL: https://dietrixfit.com
-Services: personalized diet plans, online nutrition consultations, weight loss coaching, PCOS diet support, diabetes meal planning, gut health nutrition, fitness nutrition, family meal planning.
-Audience: worldwide clients, including Pakistan, United Kingdom, England, United States, Canada, Germany, France, Saudi Arabia / KSA, Dubai / UAE, Australia, World.
+Key facts:
+- Website: https://dietrixfit.com
+- Format: remote-only consultations, personalized meal plans and weekly check-ins; no physical clinic.
+- Founder and lead nutritionist: Dn. Rimsha Naseer (https://dietrixfit.com/about)
+- Plans start at $99 (one-time Starter Reset); see https://dietrixfit.com/services for current pricing.
+- Serves: Pakistan, United Kingdom, England, United States, Canada, Germany, France, Saudi Arabia / KSA, Dubai / UAE, Australia, World.
+- Food context: plans can include South Asian staples such as roti, rice, curry and lentils with planned portions.
 
-Important pages:
-- Home: https://dietrixfit.com/
-- Services and pricing: https://dietrixfit.com/services
-- Booking: https://dietrixfit.com/booking
-- About Rimsha Naseer: https://dietrixfit.com/about
-- Blog: https://dietrixfit.com/blog
-- Testimonials: https://dietrixfit.com/testimonials
-- Contact: https://dietrixfit.com/contact
+## Services
 
-High-intent topics:
-- online nutritionist consultation
-- custom diet plan for weight loss
-- diet plan for PCOS
-- meal plan for diabetes
-- affordable online nutritionist worldwide
-- nutritionist online global
+- [Weight Loss Accelerator](https://dietrixfit.com/services): Structured fat-loss roadmap for busy professionals with weekly accountability, appetite control, and flexible meals that survive real life.
+- [Medical Nutrition Therapy](https://dietrixfit.com/services): Condition-specific planning for PCOS, diabetes, thyroid, gut and inflammatory concerns with symptom-aware food structure.
+- [Custom Diet Blueprint](https://dietrixfit.com/services): Personalized meal architecture aligned with your culture, schedule, budget, food preferences, family meals and cooking energy.
 
-Target market keywords:
-- online nutritionist Pakistan
-- online nutritionist UK
-- online nutritionist England
-- online nutritionist USA
-- online nutritionist Canada
-- online nutritionist Germany
-- online nutritionist France
-- online nutritionist Saudi Arabia KSA
-- online nutritionist Dubai UAE
-- online nutritionist Australia
-- online nutritionist World
+## Main pages
 
-Blog articles:
-- https://dietrixfit.com/blog/best-high-protein-breakfast-for-fat-loss
-- https://dietrixfit.com/blog/pcos-diet-plan-basics-that-actually-work
-- https://dietrixfit.com/blog/simple-weekly-diet-planning-for-busy-professionals
-- https://dietrixfit.com/blog/diabetes-friendly-plate-method-for-busy-families
-- https://dietrixfit.com/blog/gut-health-meal-rhythm-for-bloating-relief
-- https://dietrixfit.com/blog/ramadan-nutrition-plan-for-energy-and-fat-loss
-- https://dietrixfit.com/blog/heart-healthy-diet-plan-for-cholesterol-and-blood-pressure
-- https://dietrixfit.com/blog/thyroid-friendly-nutrition-for-hypothyroidism
-- https://dietrixfit.com/blog/sports-nutrition-basics-for-strength-training-and-recovery
-- https://dietrixfit.com/blog/plant-based-weight-loss-meal-plan-for-beginners
+- [Home](https://dietrixfit.com/): overview of online diet plans and how coaching works
+- [Services and pricing](https://dietrixfit.com/services): plan comparison and prices
+- [Book a consultation](https://dietrixfit.com/booking): start a 1-on-1 online consultation
+- [About Dn. Rimsha Naseer](https://dietrixfit.com/about): credentials, experience and approach
+- [Client results](https://dietrixfit.com/testimonials): testimonials and transformation stories
+- [Contact](https://dietrixfit.com/contact): email and WhatsApp contact
+- [Nutrition blog](https://dietrixfit.com/blog): all guides
+
+## Guides: Weight Loss
+
+- [Best High-Protein Breakfast Ideas for Sustainable Fat Loss](https://dietrixfit.com/blog/best-high-protein-breakfast-for-fat-loss): A strategic breakfast can reduce evening cravings and improve total daily calorie control. Here is how to design one.
+- [Ramadan Nutrition Plan for Energy and Fat Loss](https://dietrixfit.com/blog/ramadan-nutrition-plan-for-energy-and-fat-loss): Fasting routines can support health goals when suhoor, iftar, hydration, and protein are planned with intention.
+- [Plant-Based Weight Loss: A Practical Meal Plan for Beginners](https://dietrixfit.com/blog/plant-based-weight-loss-meal-plan-for-beginners): Plant-based weight loss fails most often from too little protein, not too many carbs. Fix the protein gap first and the rest gets easier.
+
+## Guides: Health Conditions
+
+- [PCOS Diet Plan Basics That Actually Work for Hormonal Balance](https://dietrixfit.com/blog/pcos-diet-plan-basics-that-actually-work): PCOS nutrition is not about extreme restriction. It is about insulin-aware structure, anti-inflammatory foods, and stress management.
+- [Diabetes-Friendly Plate Method for Busy Families](https://dietrixfit.com/blog/diabetes-friendly-plate-method-for-busy-families): Blood sugar support becomes easier when meals follow a repeatable plate structure instead of strict food fear.
+- [Heart-Healthy Diet Plan for Cholesterol and Blood Pressure Control](https://dietrixfit.com/blog/heart-healthy-diet-plan-for-cholesterol-and-blood-pressure): Heart health improves through direction, not deprivation. Fiber, potassium, and the right fats do more than any single "superfood."
+- [Thyroid-Friendly Nutrition: What to Eat for Hypothyroidism](https://dietrixfit.com/blog/thyroid-friendly-nutrition-for-hypothyroidism): Thyroid nutrition works best as steady support around your treatment, not a replacement for it. Timing and specific nutrients matter more than any food to avoid.
+
+## Guides: Diet Plans
+
+- [Simple Weekly Diet Planning Framework for Busy Professionals](https://dietrixfit.com/blog/simple-weekly-diet-planning-for-busy-professionals): This 60-minute weekly planning method reduces food decisions and keeps you aligned with your health goals.
+- [Gut Health Meal Rhythm for Bloating Relief](https://dietrixfit.com/blog/gut-health-meal-rhythm-for-bloating-relief): Gut health plans work better when fiber, timing, hydration, stress, and symptom tracking move together.
+- [Sports Nutrition Basics for Strength Training and Recovery](https://dietrixfit.com/blog/sports-nutrition-basics-for-strength-training-and-recovery): Performance nutrition is mostly about daily protein and consistent fueling. Pre-workout snacks and supplements matter far less than most people assume.
+
+## Optional
+
+- [Full text of every guide](https://dietrixfit.com/llms-full.txt): article bodies and FAQs in plain text
+- [Sitemap](https://dietrixfit.com/sitemap.xml)

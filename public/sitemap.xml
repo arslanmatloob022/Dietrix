@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://dietrixfit.com/</loc>
     <lastmod>2026-09-22</lastmod>
@@ -48,59 +48,89 @@
     <lastmod>2026-03-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.78</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://dietrixfit.com/blog/pcos-diet-plan-basics-that-actually-work</loc>
     <lastmod>2026-02-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.78</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://dietrixfit.com/blog/simple-weekly-diet-planning-for-busy-professionals</loc>
     <lastmod>2026-01-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.78</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1467453678174-768ec283a940?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://dietrixfit.com/blog/diabetes-friendly-plate-method-for-busy-families</loc>
     <lastmod>2026-03-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.78</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://dietrixfit.com/blog/gut-health-meal-rhythm-for-bloating-relief</loc>
     <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.78</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://dietrixfit.com/blog/ramadan-nutrition-plan-for-energy-and-fat-loss</loc>
     <lastmod>2026-02-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.78</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1543352634-a1c51d9f1fa7?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://dietrixfit.com/blog/heart-healthy-diet-plan-for-cholesterol-and-blood-pressure</loc>
     <lastmod>2026-05-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.78</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://dietrixfit.com/blog/thyroid-friendly-nutrition-for-hypothyroidism</loc>
     <lastmod>2026-06-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.78</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://dietrixfit.com/blog/sports-nutrition-basics-for-strength-training-and-recovery</loc>
     <lastmod>2026-07-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.78</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://dietrixfit.com/blog/plant-based-weight-loss-meal-plan-for-beginners</loc>
     <lastmod>2026-09-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.78</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1467453678174-768ec283a940?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
+    </image:image>
   </url>
 </urlset>

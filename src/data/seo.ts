@@ -1,5 +1,5 @@
 import type { BlogPost, FaqItem, ServiceItem } from "../types/models";
-import { certifications, services as defaultServices } from "./content";
+import { certifications, pricingTiers, services as defaultServices } from "./content";
 import { absoluteUrl, contactEmail, nutritionistName, siteName, siteUrl, targetMarkets } from "./site";
 export { absoluteUrl, contactEmail, nutritionistName, siteName, siteUrl, targetMarkets } from "./site";
 
@@ -428,7 +428,8 @@ export function buildOrganizationSchema(services: ServiceItem[] = defaultService
     logo: absoluteUrl("/brand/dietrix-fit-organization-logo-512.png"),
     image: absoluteUrl("/brand/dietrix-fit-organization-logo-512.png"),
     email: contactEmail,
-    priceRange: "$50",
+    alternateName: "Dietrix",
+    priceRange: priceRangeFromTiers(),
     description:
       "Evidence-based online nutrition coaching for weight loss, PCOS, diabetes, gut health, and performance, serving clients globally.",
     founder: {
@@ -442,7 +443,10 @@ export function buildOrganizationSchema(services: ServiceItem[] = defaultService
     // consultation practice, so address/telephone are intentionally omitted
     // rather than filled with placeholder values search engines would treat
     // as false NAP data.
-    medicalSpecialty: ["Nutrition", "Dietitian", "Weight Loss"],
+    // schema.org MedicalSpecialty enumeration value (free-text values such as
+    // "Weight Loss" are not part of the vocabulary and get ignored).
+    medicalSpecialty: "DietNutrition",
+    knowsLanguage: ["en", "ur"],
     areaServed: ["Worldwide", ...targetMarkets.map((market) => market.country)],
     availableService: services.map((service) => ({
       "@type": "Service",
@@ -464,7 +468,12 @@ export function buildPersonSchema() {
     "@type": "Person",
     "@id": `${siteUrl}/#rimsha-naseer`,
     name: nutritionistName,
+    // Unprefixed name helps engines match "Rimsha Naseer" searches and
+    // mentions to the same entity as the "Dn." display name.
+    alternateName: "Rimsha Naseer",
     jobTitle: "Certified Clinical Nutritionist",
+    description:
+      "Certified clinical nutritionist and founder of Dietrix Fit, providing online diet plans for weight loss, PCOS, diabetes, thyroid, heart and gut health.",
     image: absoluteUrl("/brand/dietrix-fit-organization-logo-512.png"),
     email: contactEmail,
     worksFor: {
@@ -497,14 +506,12 @@ export function buildWebsiteSchema() {
     "@id": `${siteUrl}/#website`,
     name: siteName,
     url: siteUrl,
+    inLanguage: "en",
     publisher: {
       "@id": `${siteUrl}/#organization`,
     },
-    potentialAction: {
-      "@type": "SearchAction",
-      target: `${siteUrl}/blog?q={search_term_string}`,
-      "query-input": "required name=search_term_string",
-    },
+    // No SearchAction: the blog has no ?q= search, so declaring one would
+    // point engines at a URL that ignores the query.
   };
 }
 
@@ -536,22 +543,72 @@ export function buildBreadcrumbSchema(items: Array<{ name: string; path: string 
   };
 }
 
+export function articleWordCount(post: BlogPost) {
+  return post.sections.reduce(
+    (total, section) =>
+      total +
+      [section.heading, section.subheading ?? "", ...section.paragraphs]
+        .join(" ")
+        .split(/\s+/)
+        .filter(Boolean).length,
+    0,
+  );
+}
+
 export function buildArticleSchema(post: BlogPost) {
+  const url = absoluteUrl(`/blog/${post.slug}`);
+
   return {
     "@context": "https://schema.org",
-    "@type": "Article",
-    mainEntityOfPage: absoluteUrl(`/blog/${post.slug}`),
+    "@type": "BlogPosting",
+    "@id": `${url}#article`,
+    mainEntityOfPage: { "@type": "WebPage", "@id": url },
+    url,
     headline: post.title,
     description: post.seoDescription,
+    abstract: post.excerpt,
     datePublished: post.publishedAt,
     dateModified: post.updatedAt ?? post.publishedAt,
+    inLanguage: "en",
     articleSection: post.category,
-    image: post.heroImage,
+    keywords: post.sections.map((section) => section.heading).join(", "),
+    wordCount: articleWordCount(post),
+    // Derived from the real word count (~200 wpm) so the two signals agree.
+    timeRequired: `PT${Math.max(1, Math.round(articleWordCount(post) / 200))}M`,
+    image: {
+      "@type": "ImageObject",
+      url: post.heroImage,
+      width: 1200,
+    },
+    isPartOf: {
+      "@type": "Blog",
+      "@id": `${siteUrl}/blog#blog`,
+      name: `${siteName} Nutrition Blog`,
+      url: absoluteUrl("/blog"),
+    },
     author: {
+      "@type": "Person",
       "@id": `${siteUrl}/#rimsha-naseer`,
+      name: nutritionistName,
+      url: absoluteUrl("/about"),
     },
     publisher: {
+      "@type": "Organization",
       "@id": `${siteUrl}/#organization`,
+      name: siteName,
+      logo: {
+        "@type": "ImageObject",
+        url: absoluteUrl("/brand/dietrix-fit-organization-logo-512.png"),
+      },
     },
   };
+}
+
+function priceRangeFromTiers() {
+  const prices = pricingTiers
+    .map((tier) => Number(tier.price.replace(/[^0-9.]/g, "")))
+    .filter((value) => Number.isFinite(value) && value > 0);
+
+  if (!prices.length) return "$$";
+  return `$${Math.min(...prices)}-$${Math.max(...prices)}`;
 }
