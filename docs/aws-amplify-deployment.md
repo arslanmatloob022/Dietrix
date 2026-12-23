@@ -1,3 +1,7 @@
+> **Retired (December 2026).** Production moved back to EC2 + Nginx; see
+> [`aws-nginx-deployment.md`](./aws-nginx-deployment.md). Nothing in this doc
+> or in `amplify.yml` affects the live site.
+
 # AWS Amplify Hosting deployment (current)
 
 As of this writing, **AWS Amplify Hosting is the production target** for

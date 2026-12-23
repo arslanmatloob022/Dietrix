@@ -1,13 +1,10 @@
-# AWS/Nginx deployment for canonical Dietrix URLs (historical)
+# AWS EC2 / Nginx deployment for canonical Dietrix URLs
 
-> **Superseded.** Production now runs on AWS Amplify Hosting — see
-> [`aws-amplify-deployment.md`](./aws-amplify-deployment.md). This doc is
-> kept because its routing policy (no trailing slash, real 404s, no SPA
-> fallback) is exactly what got translated into Amplify's rewrite rules,
-> and because the `dietrix.fit` retired-domain redirect may still need to
-> run from a small nginx instance rather than Amplify (Amplify can't do a
-> per-domain redirect within one app) — see the "Custom domain" section
-> of the Amplify doc.
+> **Active deployment target.** Production runs on EC2 behind Nginx using
+> [`deploy/nginx/dietrix.conf`](../deploy/nginx/dietrix.conf), serving the
+> committed `dist/` build from `/var/www/dietrix/dist`. The AWS Amplify setup
+> ([`aws-amplify-deployment.md`](./aws-amplify-deployment.md)) is retired and
+> kept for reference only.
 
 The production domain is **dietrixfit.com**. The previous domain,
 `dietrix.fit`, is retired and permanently 301-redirects every URL to its
