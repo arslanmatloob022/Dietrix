@@ -74,6 +74,28 @@ const keyTakeaways = computed(() => {
 
 const articleFaqs = computed(() => article.value?.articleFaqs ?? []);
 
+const heroAlt = computed(() =>
+  article.value
+    ? `${article.value.title}: nutrition guide by ${nutritionistName}`
+    : "",
+);
+
+const dateFormatter = new Intl.DateTimeFormat("en-GB", {
+  day: "numeric",
+  month: "long",
+  year: "numeric",
+  timeZone: "UTC",
+});
+
+function formatDate(isoDate: string) {
+  return dateFormatter.format(new Date(`${isoDate}T00:00:00Z`));
+}
+
+const lastUpdated = computed(() => {
+  const updated = article.value?.updatedAt;
+  return updated && updated !== article.value?.publishedAt ? updated : null;
+});
+
 function sectionId(heading: string) {
   return heading
     .toLowerCase()
@@ -98,6 +120,10 @@ watchEffect(() => {
     path: `/blog/${article.value.slug}`,
     type: "article",
     image: article.value.heroImage,
+    imageAlt: heroAlt.value,
+    publishedTime: article.value.publishedAt,
+    modifiedTime: article.value.updatedAt ?? article.value.publishedAt,
+    section: article.value.category,
     keywords: [article.value.category, article.value.title],
   });
 
@@ -122,7 +148,16 @@ watchEffect(() => {
       <header class="article-hero reveal">
         <div class="hero-copy">
           <p class="meta">
-            By {{ nutritionistName }} · {{ article.category }} · {{ article.readTime }}
+            By <RouterLink to="/about" rel="author">{{ nutritionistName }}</RouterLink>
+            · {{ article.category }} · {{ article.readTime }}
+          </p>
+          <p class="article-dates">
+            Published
+            <time :datetime="article.publishedAt">{{ formatDate(article.publishedAt) }}</time>
+            <template v-if="lastUpdated">
+              · Updated
+              <time :datetime="lastUpdated">{{ formatDate(lastUpdated) }}</time>
+            </template>
           </p>
           <h1>{{ article.title }}</h1>
           <p class="excerpt">{{ article.excerpt }}</p>
@@ -137,8 +172,12 @@ watchEffect(() => {
         <div class="hero-media glass-card">
           <img
             :src="article.heroImage"
-            :alt="`${article.title} nutrition article by ${nutritionistName}`"
-            loading="lazy"
+            :alt="heroAlt"
+            width="1200"
+            height="800"
+            loading="eager"
+            fetchpriority="high"
+            decoding="async"
           />
           <div class="media-overlay" aria-hidden="true"></div>
           <div class="media-card">
@@ -224,6 +263,23 @@ watchEffect(() => {
               <p>{{ faq.answer }}</p>
             </article>
           </section>
+
+          <aside class="article-author action-note reveal" aria-label="About the author">
+            <strong>About the author</strong>
+            <span>
+              {{ nutritionistName }} is a certified clinical nutritionist
+              (M.Sc. Clinical Nutrition, Certified Diabetes Educator) and
+              founder of Dietrix Fit, coaching clients in 14+ countries online
+              on weight loss, PCOS, diabetes and long-term eating habits.
+              <RouterLink to="/about">Read the full profile</RouterLink>.
+            </span>
+            <strong>Medical note</strong>
+            <span>
+              This guide is general nutrition education, not a diagnosis or a
+              treatment plan. If you have a medical condition, are pregnant or
+              take medication, check with your doctor before changing your diet.
+            </span>
+          </aside>
         </div>
       </section>
     </article>
@@ -561,6 +617,23 @@ watchEffect(() => {
   margin: 0;
   color: var(--ink-600);
   line-height: 1.82;
+}
+
+.article-dates {
+  margin: 0;
+  color: var(--ink-600);
+  font-size: 0.9rem;
+}
+
+.meta a,
+.article-author a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.article-author {
+  margin-top: 0;
 }
 
 .action-note {

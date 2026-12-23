@@ -1,7 +1,9 @@
 import { execFileSync } from "node:child_process";
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
-import { dirname, resolve } from "node:path";
-import { fileURLToPath } from "node:url";
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { dirname, join, resolve } from "node:path";
+import { fileURLToPath, pathToFileURL } from "node:url";
+import { transformWithOxc } from "vite";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const publicDir = resolve(root, "public");
@@ -27,13 +29,28 @@ const today = new Intl.DateTimeFormat("en-CA", {
   day: "2-digit",
 }).format(new Date());
 
-const content = readFileSync(contentFile, "utf8");
-const blogSlugs = [...content.matchAll(/slug:\s*'([^']+)'/g)].map(
-  (match) => match[1],
-);
-const blogPublishDates = [...content.matchAll(/publishedAt:\s*'([^']+)'/g)].map(
-  (match) => match[1],
-);
+// Load the real content module so titles, excerpts, FAQs and dates here stay
+// in lockstep with what the pages render (instead of regex-scraping the
+// source). content.ts has only type-only imports, so a plain TS -> JS
+// transform via Vite's bundled Oxc transformer is enough, and it works on any Node
+// version the build image ships (no reliance on native type stripping).
+async function loadContentModule() {
+  const source = readFileSync(contentFile, "utf8");
+  const { code } = await transformWithOxc(source, contentFile, {
+    lang: "ts",
+  });
+  const tempDir = mkdtempSync(join(tmpdir(), "dietrix-seo-"));
+  const tempFile = join(tempDir, "content.mjs");
+  writeFileSync(tempFile, code);
+  try {
+    return await import(pathToFileURL(tempFile).href);
+  } finally {
+    rmSync(tempDir, { recursive: true, force: true });
+  }
+}
+
+const { blogPosts, faqs, nutritionistProfile, certifications, pricingTiers, services } =
+  await loadContentModule();
 
 // lastmod must track real content changes, not the build date — a sitemap
 // that reports "today" for every URL on every build teaches Google to
@@ -61,12 +78,21 @@ const staticRoutes = [
   { path: "/contact", priority: "0.8", changefreq: "monthly", lastmod: lastCommitDate("src/views/ContactView.vue") },
 ];
 
-const blogRoutes = blogSlugs.map((slug, index) => ({
-  path: `/blog/${slug}`,
+const blogRoutes = blogPosts.map((post) => ({
+  path: `/blog/${post.slug}`,
   priority: "0.78",
   changefreq: "monthly",
-  lastmod: blogPublishDates[index] ?? today,
+  lastmod: post.updatedAt ?? post.publishedAt ?? today,
+  image: { loc: post.heroImage, title: post.title },
 }));
+
+function xmlEscape(value) {
+  return String(value)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
 
 function absolute(path) {
   return new URL(path, siteUrl).toString();
@@ -74,14 +100,21 @@ function absolute(path) {
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${[...staticRoutes, ...blogRoutes]
   .map(
     (route) => `  <url>
     <loc>${absolute(route.path)}</loc>
     <lastmod>${route.lastmod}</lastmod>
     <changefreq>${route.changefreq}</changefreq>
-    <priority>${route.priority}</priority>
+    <priority>${route.priority}</priority>${
+      route.image
+        ? `
+    <image:image>
+      <image:loc>${xmlEscape(route.image.loc)}</image:loc>
+    </image:image>`
+        : ""
+    }
   </url>`,
   )
   .join("\n")}
@@ -100,47 +133,121 @@ Allow: /
 Sitemap: ${absolute(sitemapPath)}
 `;
 
+const byCategory = blogPosts.reduce((groups, post) => {
+  (groups[post.category] ??= []).push(post);
+  return groups;
+}, {});
+
+const lowestPrice = Math.min(
+  ...pricingTiers.map((tier) => Number(tier.price.replace(/[^0-9.]/g, ""))),
+);
+
+// llms.txt (https://llmstxt.org): a short, link-rich map for AI assistants and
+// answer engines. Titles + one-line summaries let a model pick the right page
+// to cite without crawling the whole site.
 const llms = `# Dietrix Fit
 
-Dietrix Fit is a global online nutrition platform led by Dn. Rimsha Naseer, Certified Clinical Nutritionist.
+> Dietrix Fit is a 100% online nutrition practice led by ${nutritionistProfile.name}, ${nutritionistProfile.role} (${certifications.join(", ")}; ${nutritionistProfile.experience} experience). It provides personalized diet plans and 1-on-1 online nutrition consultations for weight loss, PCOS, diabetes, thyroid, heart health, gut health and sports nutrition, for clients in Pakistan and worldwide.
 
-Primary URL: ${siteUrl}
-Services: personalized diet plans, online nutrition consultations, weight loss coaching, PCOS diet support, diabetes meal planning, gut health nutrition, fitness nutrition, family meal planning.
-Audience: worldwide clients, including ${targetMarkets.join(", ")}.
+Key facts:
+- Website: ${siteUrl}
+- Format: remote-only consultations, personalized meal plans and weekly check-ins; no physical clinic.
+- Founder and lead nutritionist: ${nutritionistProfile.name} (${absolute("/about")})
+- Plans start at $${lowestPrice} (one-time Starter Reset); see ${absolute("/services")} for current pricing.
+- Serves: ${targetMarkets.join(", ")}.
+- Food context: plans can include South Asian staples such as roti, rice, curry and lentils with planned portions.
 
-Important pages:
-- Home: ${absolute("/")}
-- Services and pricing: ${absolute("/services")}
-- Booking: ${absolute("/booking")}
-- About Rimsha Naseer: ${absolute("/about")}
-- Blog: ${absolute("/blog")}
-- Testimonials: ${absolute("/testimonials")}
-- Contact: ${absolute("/contact")}
+## Services
 
-High-intent topics:
-- online nutritionist consultation
-- custom diet plan for weight loss
-- diet plan for PCOS
-- meal plan for diabetes
-- affordable online nutritionist worldwide
-- nutritionist online global
+${services.map((service) => `- [${service.title}](${absolute("/services")}): ${service.summary}`).join("\n")}
 
-Target market keywords:
-${targetMarkets
+## Main pages
+
+- [Home](${absolute("/")}): overview of online diet plans and how coaching works
+- [Services and pricing](${absolute("/services")}): plan comparison and prices
+- [Book a consultation](${absolute("/booking")}): start a 1-on-1 online consultation
+- [About ${nutritionistProfile.name}](${absolute("/about")}): credentials, experience and approach
+- [Client results](${absolute("/testimonials")}): testimonials and transformation stories
+- [Contact](${absolute("/contact")}): email and WhatsApp contact
+- [Nutrition blog](${absolute("/blog")}): all guides
+
+${Object.entries(byCategory)
   .map(
-    (market) =>
-      `- online nutritionist ${market.replace(" / ", " ").replace("United States", "USA").replace("United Kingdom", "UK")}`,
-  )
-  .join("\n")}
+    ([category, posts]) => `## Guides: ${category}
 
-Blog articles:
-${blogSlugs.map((slug) => `- ${absolute(`/blog/${slug}`)}`).join("\n")}
+${posts
+  .map((post) => `- [${post.title}](${absolute(`/blog/${post.slug}`)}): ${post.excerpt}`)
+  .join("\n")}`,
+  )
+  .join("\n\n")}
+
+## Optional
+
+- [Full text of every guide](${absolute("/llms-full.txt")}): article bodies and FAQs in plain text
+- [Sitemap](${absolute("/sitemap.xml")})
 `;
+
+// llms-full.txt: the complete article text and FAQ answers as plain
+// Markdown, so answer engines can quote accurate passages without executing
+// the site's JavaScript.
+const llmsFull = `# Dietrix Fit: full nutrition guides
+
+Source: ${siteUrl}. Author of all guides: ${nutritionistProfile.name}, ${nutritionistProfile.role}.
+These guides are general nutrition education, not medical advice.
+
+## Frequently asked questions about Dietrix Fit
+
+${faqs.map((faq) => `### ${faq.question}\n\n${faq.answer}`).join("\n\n")}
+
+${blogPosts
+  .map(
+    (post) => `---
+
+# ${post.title}
+
+URL: ${absolute(`/blog/${post.slug}`)}
+Category: ${post.category}
+Published: ${post.publishedAt}${post.updatedAt ? `\nUpdated: ${post.updatedAt}` : ""}
+Author: ${nutritionistProfile.name}
+
+${post.excerpt}
+
+${post.sections
+  .map(
+    (section) =>
+      `## ${section.heading}\n\n${section.subheading ? `${section.subheading}\n\n` : ""}${section.paragraphs.join("\n\n")}`,
+  )
+  .join("\n\n")}
+
+## FAQ
+
+${post.articleFaqs.map((faq) => `### ${faq.question}\n\n${faq.answer}`).join("\n\n")}
+`,
+  )
+  .join("\n")}`;
+
+// Amplify Hosting has no file-based routing config: these rules are pasted
+// into Hosting -> Rewrites and redirects -> Manage redirects. Generating them
+// from the same route list as the sitemap means a new article can never ship
+// without its rewrite (which would otherwise 404 on the catch-all).
+const routedPaths = [...staticRoutes, ...blogRoutes]
+  .map((route) => route.path)
+  .filter((path) => path !== "/");
+const amplifyRules = [
+  ...routedPaths.map((path) => ({ source: `${path}/`, target: path, status: "301" })),
+  ...routedPaths.map((path) => ({ source: path, target: `${path}/index.html`, status: "200" })),
+  { source: "/<*>", target: "/404/index.html", status: "404" },
+];
 
 mkdirSync(publicDir, { recursive: true });
 writeFileSync(resolve(publicDir, sitemapPath.slice(1)), sitemap);
 writeFileSync(resolve(publicDir, "robots.txt"), robots);
 writeFileSync(resolve(publicDir, "llms.txt"), llms);
+writeFileSync(resolve(publicDir, "llms-full.txt"), llmsFull);
+writeFileSync(
+  resolve(root, "docs/aws-amplify-rewrites-and-redirects.json"),
+  `[\n${amplifyRules.map((rule) => `  ${JSON.stringify(rule).replace(/,/g, ", ").replace(/:/g, ": ")}`).join(",\n")}\n]\n`,
+);
 
 console.log(
   `Generated ${blogRoutes.length + staticRoutes.length} sitemap URLs.`,

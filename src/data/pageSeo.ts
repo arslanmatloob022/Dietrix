@@ -19,11 +19,12 @@ export type PageSeo = {
 
 export const pageSeo: Record<PageSeoKey, PageSeo> = {
   home: {
-    title: "Online Nutritionist Pakistan, USA, UK | Dietrix",
+    title: "Online Dietitian & Nutritionist in Pakistan | Dietrix Fit",
     description:
-      "Get a personalized diet plan from a certified nutritionist, 100% online. Real results for weight loss, PCOS, and diabetes — trusted by 1,800+ clients worldwide.",
+      "Personalized online diet plans from certified clinical nutritionist Dn. Rimsha Naseer for weight loss, PCOS and diabetes. Pakistan, UK, USA and worldwide.",
     path: "/",
     keywords: [
+      "online dietitian Pakistan",
       "online nutritionist consultation",
       "online nutritionist Pakistan",
       "online nutritionist USA",
@@ -48,9 +49,9 @@ export const pageSeo: Record<PageSeoKey, PageSeo> = {
     ],
   },
   about: {
-    title: "About Rimsha Naseer, Nutritionist | Dietrix",
+    title: "About Dn. Rimsha Naseer, Clinical Nutritionist | Dietrix Fit",
     description:
-      "Meet Rimsha Naseer, certified clinical nutritionist offering evidence-based online diet plans for weight loss, PCOS, diabetes, and gut health care worldwide.",
+      "Meet Dn. Rimsha Naseer: M.Sc. Clinical Nutrition, Certified Diabetes Educator and PCOS specialist with 9+ years coaching clients in 14+ countries online.",
     path: "/about",
     keywords: [
       "Rimsha Naseer nutritionist",
@@ -60,9 +61,9 @@ export const pageSeo: Record<PageSeoKey, PageSeo> = {
     type: "profile",
   },
   services: {
-    title: "Diet Plans Pakistan, USA, UK & Global | Dietrix",
+    title: "Diet Plans for Weight Loss, PCOS & Diabetes | Dietrix Fit",
     description:
-      "Compare online diet plans for Pakistan, UK, USA, Canada, Germany, France, KSA, Dubai, and Australia for weight loss, PCOS, and diabetes support online.",
+      "Compare online diet plans and pricing for weight loss, PCOS, diabetes and gut health, each built around your food, schedule and medical needs.",
     path: "/services",
     keywords: [
       "custom diet plan for weight loss",
@@ -83,9 +84,9 @@ export const pageSeo: Record<PageSeoKey, PageSeo> = {
     ],
   },
   booking: {
-    title: "Book Online Nutritionist Worldwide | Dietrix",
+    title: "Book an Online Dietitian Consultation | Dietrix Fit",
     description:
-      "Book an online nutritionist for Pakistan, USA, UK, Canada, Germany, France, KSA, Dubai, or Australia and get a custom diet plan from home today online.",
+      "Book a 1-on-1 online nutrition consultation with Dn. Rimsha Naseer. Share your goals, choose a plan and get a personalized diet plan from anywhere.",
     path: "/booking",
     keywords: [
       "book nutrition consultation online",
@@ -100,9 +101,9 @@ export const pageSeo: Record<PageSeoKey, PageSeo> = {
     ],
   },
   blog: {
-    title: "Global Nutrition Blog: Weight Loss Diet Plans",
+    title: "Nutrition Blog: Diet Plans, PCOS & Weight Loss | Dietrix Fit",
     description:
-      "Read nutrition guides for Pakistan, UK, USA, Canada, Germany, France, KSA, Dubai, and Australia on weight loss, PCOS, diabetes, and meal planning tips.",
+      "Evidence-based nutrition guides by Dn. Rimsha Naseer on weight loss, PCOS, diabetes, thyroid, heart health, gut health and practical meal planning.",
     path: "/blog",
     keywords: [
       "nutrition blog",
@@ -117,7 +118,7 @@ export const pageSeo: Record<PageSeoKey, PageSeo> = {
     ],
   },
   testimonials: {
-    title: "Nutritionist Reviews & Results | Dietrix",
+    title: "Client Reviews & Diet Plan Results | Dietrix Fit",
     description:
       "See Dietrix Fit reviews, transformation stories, and client results from online weight loss, PCOS, diabetes, and meal planning coaching worldwide.",
     path: "/testimonials",
@@ -128,9 +129,9 @@ export const pageSeo: Record<PageSeoKey, PageSeo> = {
     ],
   },
   contact: {
-    title: "Contact Online Nutritionist Worldwide | Dietrix",
+    title: "Contact Dietrix Fit | Online Nutritionist Support",
     description:
-      "Contact Dietrix Fit for online diet plans in Pakistan, USA, UK, Canada, Germany, France, KSA, Dubai, Australia, and worldwide support from home.",
+      "Contact Dietrix Fit by email or WhatsApp for help choosing an online diet plan, booking a consultation or following up on your nutrition program.",
     path: "/contact",
     keywords: [
       "contact online nutritionist",

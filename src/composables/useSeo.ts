@@ -46,6 +46,16 @@ export function useSeo(meta: SiteMeta) {
     const robots = meta.robots ?? 'index, follow, max-image-preview:large'
     const type = meta.type === 'article' ? 'article' : 'website'
     const image = meta.image ?? DEFAULT_SOCIAL_IMAGE
+    const imageAlt = meta.imageAlt ?? `${siteName}: online nutrition coaching`
+    const articleMeta =
+        type === 'article'
+            ? [
+                  ...(meta.publishedTime ? [{ property: 'article:published_time', content: meta.publishedTime }] : []),
+                  ...(meta.modifiedTime ? [{ property: 'article:modified_time', content: meta.modifiedTime }] : []),
+                  ...(meta.section ? [{ property: 'article:section', content: meta.section }] : []),
+                  { property: 'article:author', content: absoluteUrl('/about') },
+              ]
+            : []
     const googleVerification = import.meta.env.VITE_GOOGLE_SITE_VERIFICATION as string | undefined
 
     if (import.meta.env.SSR) {
@@ -58,6 +68,7 @@ export function useSeo(meta: SiteMeta) {
                 { name: 'twitter:title', content: meta.title },
                 { name: 'twitter:description', content: meta.description },
                 { name: 'twitter:image', content: image },
+                { name: 'twitter:image:alt', content: imageAlt },
                 ...(googleVerification ? [{ name: 'google-site-verification', content: googleVerification }] : []),
             ],
             link: [
@@ -78,6 +89,8 @@ export function useSeo(meta: SiteMeta) {
                 { property: 'og:image', content: image },
                 { property: 'og:image:width', content: '1200' },
                 { property: 'og:image:height', content: '630' },
+                { property: 'og:image:alt', content: imageAlt },
+                ...articleMeta,
             ],
         })
         return
@@ -94,12 +107,15 @@ export function useSeo(meta: SiteMeta) {
     upsertMeta('twitter:title', meta.title)
     upsertMeta('twitter:description', meta.description)
     upsertMeta('twitter:image', image)
+    upsertMeta('twitter:image:alt', imageAlt)
 
     if (googleVerification) {
         upsertMeta('google-site-verification', googleVerification)
     }
 
     upsertProperty('og:image', image)
+    upsertProperty('og:image:alt', imageAlt)
+    articleMeta.forEach((entry) => upsertProperty(entry.property, entry.content))
     upsertProperty('og:type', type)
     upsertProperty('og:site_name', siteName)
     upsertProperty('og:title', meta.title)

@@ -34,15 +34,20 @@ already uses elsewhere.
 
 ## Rewrites and redirects
 
-In the Amplify Console: **App settings → Rewrites and redirects** → delete
-the auto-added default rule → add the rules in
+In the Amplify Console: **Hosting → Rewrites and redirects → Manage
+redirects** → delete the auto-added default rules → add the rules in
 [`aws-amplify-rewrites-and-redirects.json`](./aws-amplify-rewrites-and-redirects.json),
 **in the order given** (first match wins, and the trailing-slash 301s must
 come before the no-slash 200 rewrites, with the `/<*>` → `/404/index.html`
 catch-all last). Amplify's UI lets you add rules one at a time, or use
 "Open text editor" to paste the array directly.
 
-This will not touch `sitemap.xml`, `robots.txt`, `llms.txt`,
+The JSON file is **generated** by `scripts/generate-seo-assets.mjs` (it runs
+on every build) from the same route list as the sitemap. After adding or
+renaming a blog post, re-paste the regenerated file into the Console, or
+the new URL will fall through to the 404 catch-all.
+
+This will not touch `sitemap.xml`, `robots.txt`, `llms.txt`, `llms-full.txt`,
 `manifest.webmanifest`, `sitemap.xsl`, `favicon.svg`, or anything under
 `/assets/` — those are literal files in the build output and Amplify
 serves them directly without ever reaching the rules table, **provided

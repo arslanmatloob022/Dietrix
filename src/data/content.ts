@@ -324,7 +324,8 @@ export const blogPosts: BlogPost[] = [
         excerpt:
             'A strategic breakfast can reduce evening cravings and improve total daily calorie control. Here is how to design one.',
         publishedAt: '2026-03-11',
-        readTime: '7 min read',
+        updatedAt: '2026-12-23',
+        readTime: '5 min read',
         heroImage:
             'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1200&q=80',
         sections: [
@@ -365,6 +366,49 @@ export const blogPosts: BlogPost[] = [
                     'Track afternoon hunger, evening cravings, and workout energy for two weeks. These signals often show whether breakfast needs more fiber, more protein, or a lighter portion.',
                 ],
             },
+            {
+                heading: 'Protein Amounts in Common Breakfast Foods',
+                subheading: 'Know what 25 to 35 grams looks like',
+                paragraphs: [
+                    'Two large eggs provide roughly 12 to 13 grams of protein, so eggs alone rarely reach the target. Adding a glass of milk, a small bowl of Greek yogurt, or a slice of paneer closes the gap without making the meal heavy.',
+                    'Plain Greek yogurt typically gives 15 to 20 grams per 170-gram pot, cottage cheese about 12 to 14 grams per half cup, and firm tofu around 15 to 20 grams per 150 grams. A scoop of whey or plant protein powder usually adds 20 to 25 grams.',
+                    'Read the nutrition label rather than the front of the pack. Flavored yogurts and granolas often carry more sugar than protein, while plain versions topped with your own fruit give you control over both.',
+                ],
+            },
+            {
+                heading: 'Desi Breakfasts Made Higher in Protein',
+                subheading: 'Keep the foods you enjoy and change the ratios',
+                paragraphs: [
+                    'Paratha with sweet tea is a common breakfast across Pakistan and South Asia, but it is mostly refined flour and fat with little protein. One whole-wheat roti with egg bhurji or a vegetable omelette keeps the familiar taste and roughly doubles the protein.',
+                    'Chana chaat, moong dal chilla, and besan cheela are strong choices because legumes bring protein and fiber together. Serve them with a bowl of yogurt or raita to move the meal into the 25-gram range.',
+                    'If halwa puri or nihari is part of a weekend tradition, plan it as an occasional meal rather than a weekly default, and keep the rest of that day lighter and protein-forward.',
+                ],
+            },
+            {
+                heading: 'A Sample Week of High-Protein Breakfasts',
+                subheading: 'Rotate three or four templates',
+                paragraphs: [
+                    'Monday and Thursday: a two-egg vegetable omelette with one whole-wheat roti or seeded toast and a small fruit. Tuesday and Friday: a Greek yogurt bowl with berries, a few spoons of oats, and chia seeds.',
+                    'Wednesday: moong dal chilla with mint yogurt. Weekend: tofu or paneer scramble with peppers and onions plus whole-grain toast, or a smoothie made with milk, banana, a scoop of protein powder, and a spoon of peanut butter.',
+                    'Prepare the slow parts in advance. Boiled eggs, overnight oats, and chopped vegetables can be ready the night before, so a busy morning only needs five minutes of assembly.',
+                ],
+            },
+            {
+                heading: 'Drinks and Add-Ons That Undo a Good Breakfast',
+                paragraphs: [
+                    'Sweetened tea or coffee taken two or three times a morning can add a surprising amount of sugar. Reducing the sugar gradually, or switching one cup to unsweetened, is an easy win.',
+                    'Fruit juice, even fresh juice, delivers the sugar of several fruits without the fiber that keeps you full. Eat the whole fruit and drink water or milk instead.',
+                    'Healthy toppings still count. Large handfuls of granola, nuts, nut butter, or honey can double the calories of a yogurt bowl, so measure them for the first couple of weeks until portions become automatic.',
+                ],
+            },
+            {
+                heading: 'Who Should Get Personal Advice First',
+                paragraphs: [
+                    'People with chronic kidney disease are often advised to limit protein, so they should follow the targets set by their doctor or renal dietitian rather than general fat-loss guidance.',
+                    'If you have diabetes and use insulin or tablets that can cause low blood sugar, changing the size or timing of breakfast can affect your readings. Make changes gradually and check with your care team.',
+                    'Pregnant and breastfeeding women, teenagers, and anyone with a history of disordered eating also benefit from individual guidance, because their energy and protein needs differ from standard fat-loss advice.',
+                ],
+            },
         ],
         articleFaqs: [
             {
@@ -382,23 +426,35 @@ export const blogPosts: BlogPost[] = [
                 question: 'What if I have low appetite in the morning?',
                 answer: 'Start with a lighter protein smoothie and scale up the portion over 1 to 2 weeks rather than forcing a full plate immediately.',
             },
+            {
+                id: 'best-high-protein-breakfast-for-fat-loss-faq-4',
+                question: 'Is it okay to eat eggs every day for breakfast?',
+                answer: 'For most healthy adults, an egg-based breakfast every day fits a balanced diet, especially with vegetables and whole grains. If you have high LDL cholesterol or diabetes, ask your doctor or nutritionist how many eggs suit you.',
+            },
+            {
+                id: 'best-high-protein-breakfast-for-fat-loss-faq-5',
+                question: 'Can a desi breakfast like paratha be part of a fat-loss plan?',
+                answer: 'Occasionally, yes. For everyday use, a whole-wheat roti with eggs, chana, or a moong dal chilla gives more protein and fiber for similar calories, which keeps you fuller until lunch.',
+            },
         ],
         internalLinks: [
             { label: 'Explore our weight loss services', to: '/services' },
             { label: 'Book a 1-on-1 consultation', to: '/booking' },
+            { label: 'Read: weekly meal planning for busy professionals', to: '/blog/simple-weekly-diet-planning-for-busy-professionals' },
         ],
     },
     {
         slug: 'pcos-diet-plan-basics-that-actually-work',
         title: 'PCOS Diet Plan Basics That Actually Work for Hormonal Balance',
-        seoTitle: 'PCOS Diet Plan Online | Nutrition Coaching',
+        seoTitle: 'PCOS Diet Plan: Foods, Meal Timing & Tips | Dietrix Fit',
         seoDescription:
             'Learn PCOS diet plan basics with meal timing, insulin-friendly foods, protein, fiber, and habit strategies for hormonal balance and cravings naturally.',
         category: 'Health Conditions',
         excerpt:
             'PCOS nutrition is not about extreme restriction. It is about insulin-aware structure, anti-inflammatory foods, and stress management.',
         publishedAt: '2026-02-25',
-        readTime: '9 min read',
+        updatedAt: '2026-12-23',
+        readTime: '5 min read',
         heroImage:
             'https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1200&q=80',
         sections: [
@@ -439,6 +495,50 @@ export const blogPosts: BlogPost[] = [
                     'A weekly review makes the plan feel less emotional. Instead of guessing whether the diet is working, you can adjust meals based on real patterns.',
                 ],
             },
+            {
+                heading: 'What a PCOS-Friendly Day of Eating Looks Like',
+                subheading: 'A sample day built on the insulin-friendly plate',
+                paragraphs: [
+                    'Breakfast: a two-egg omelette with spinach and one whole-wheat roti, or Greek yogurt with berries and a spoon of ground flaxseed. Lunch: grilled chicken or a chickpea salad with a measured portion of brown rice or quinoa and plenty of vegetables.',
+                    'Afternoon snack, if you are genuinely hungry: a small handful of almonds with an apple, or roasted chana. Dinner: fish or lentil curry with a fist-sized portion of rice, a large serving of vegetables, and raita.',
+                    'The pattern matters more than the exact dishes: protein at every meal, half the plate as vegetables, a controlled portion of slow carbohydrate, and a planned snack instead of grazing.',
+                ],
+            },
+            {
+                heading: 'Weight Loss and PCOS',
+                subheading: 'Small changes in weight can make a real difference',
+                paragraphs: [
+                    'For people with PCOS who carry excess weight, international guidelines note that losing around 5 to 10 percent of body weight can improve cycle regularity, insulin sensitivity, and other symptoms. For someone weighing 80 kilograms, that is 4 to 8 kilograms, not a dramatic transformation.',
+                    'Very low-calorie or crash diets often backfire with PCOS because they increase cravings and are hard to sustain. A moderate calorie deficit with high protein and fiber protects muscle and keeps hunger manageable.',
+                    'Not everyone with PCOS needs to lose weight. Lean PCOS is common, and in that case the focus shifts to insulin-friendly meal structure, strength training, sleep, and stress management rather than eating less.',
+                ],
+            },
+            {
+                heading: 'Common PCOS Diet Myths',
+                subheading: 'What you do not need to cut out',
+                paragraphs: [
+                    'You do not need to remove all carbohydrates. Whole grains, legumes, fruit, and starchy vegetables provide fiber and nutrients. The goal is portion size and pairing with protein, not elimination.',
+                    'Dairy and gluten are not universal PCOS triggers. Remove them only if you notice a clear personal reaction or have a diagnosed intolerance; otherwise you add restriction without proven benefit.',
+                    'Supplements such as inositol are widely discussed for PCOS. Some people find them helpful, but they work alongside diet and medical care and should be discussed with your doctor, especially if you are trying to conceive or take other medication.',
+                ],
+            },
+            {
+                heading: 'Exercise That Supports PCOS',
+                subheading: 'Movement improves insulin sensitivity',
+                paragraphs: [
+                    'Strength training two or three times a week builds muscle, which uses glucose and improves insulin sensitivity. Bodyweight exercises at home are a good start if a gym is not practical.',
+                    'General activity guidelines of around 150 minutes of moderate exercise a week, such as brisk walking, apply to people with PCOS too, and more activity brings additional benefit.',
+                    'A 10 to 15 minute walk after your largest meal is one of the simplest habits for steadier blood sugar, and it combines well with the insulin-friendly plate.',
+                ],
+            },
+            {
+                heading: 'When to Involve Your Doctor',
+                paragraphs: [
+                    'PCOS is a medical diagnosis. Irregular or absent periods, excess hair growth, severe acne, or difficulty getting pregnant should be assessed by a doctor or gynecologist, with blood tests and an ultrasound when advised.',
+                    'Medicines such as metformin or hormonal treatment may be part of your care. Nutrition coaching supports these treatments rather than replacing them, so never stop prescribed medication because of a diet change.',
+                    'PCOS raises the long-term risk of type 2 diabetes and heart disease, so ask your doctor to check fasting glucose or HbA1c and cholesterol periodically. These results also help your nutritionist tailor the plan.',
+                ],
+            },
         ],
         articleFaqs: [
             {
@@ -456,23 +556,35 @@ export const blogPosts: BlogPost[] = [
                 question: 'Does nutrition alone manage PCOS symptoms?',
                 answer: 'Nutrition is powerful, but sleep regularity and strength training are major multipliers — paired interventions consistently outperform diet changes alone.',
             },
+            {
+                id: 'pcos-diet-plan-basics-that-actually-work-faq-4',
+                question: 'What is the best breakfast for PCOS?',
+                answer: 'A breakfast with protein and fiber, such as eggs with vegetables and a whole-wheat roti, Greek yogurt with berries and seeds, or a moong dal chilla, keeps blood sugar and cravings steadier than a sweet or refined breakfast.',
+            },
+            {
+                id: 'pcos-diet-plan-basics-that-actually-work-faq-5',
+                question: 'How much weight do I need to lose to improve PCOS symptoms?',
+                answer: 'For people with PCOS who are above a healthy weight, losing around 5 to 10 percent of body weight often improves cycles and insulin sensitivity. People with lean PCOS benefit from meal structure and exercise without weight loss.',
+            },
         ],
         internalLinks: [
             { label: 'See our medical nutrition therapy program', to: '/services' },
             { label: 'Speak with our nutritionist', to: '/contact' },
+            { label: 'Read: the diabetes-friendly plate method', to: '/blog/diabetes-friendly-plate-method-for-busy-families' },
         ],
     },
     {
         slug: 'simple-weekly-diet-planning-for-busy-professionals',
         title: 'Simple Weekly Diet Planning Framework for Busy Professionals',
-        seoTitle: 'Weekly Diet Planning for Busy Professionals',
+        seoTitle: 'Weekly Meal Plan for Busy Professionals | Dietrix Fit',
         seoDescription:
             'Use a realistic weekly diet planning system for busy professionals who want healthy eating without spending hours in the kitchen every week at home.',
         category: 'Diet Plans',
         excerpt:
             'This 60-minute weekly planning method reduces food decisions and keeps you aligned with your health goals.',
         publishedAt: '2026-01-30',
-        readTime: '6 min read',
+        updatedAt: '2026-12-23',
+        readTime: '4 min read',
         heroImage:
             'https://images.unsplash.com/photo-1467453678174-768ec283a940?auto=format&fit=crop&w=1200&q=80',
         sections: [
@@ -513,6 +625,48 @@ export const blogPosts: BlogPost[] = [
                     'The goal is not to avoid social meals. The goal is to keep enough rhythm that one relaxed meal does not become three chaotic days.',
                 ],
             },
+            {
+                heading: 'A Sample Weekly Plan Template',
+                subheading: 'Two breakfasts, two lunches, three dinners',
+                paragraphs: [
+                    'Breakfasts: overnight oats with Greek yogurt and fruit, or eggs with whole-grain toast and tomatoes. Lunches: a chicken or chickpea grain bowl, or leftovers from dinner packed the night before.',
+                    'Dinners: on Monday and Thursday, grilled chicken or fish with roasted vegetables and rice; on Tuesday and Friday, daal with roti and salad; on Wednesday and Saturday, a vegetable stir-fry with eggs or paneer. Sunday stays flexible.',
+                    'Write the plan where you will see it, such as a phone note or the fridge door. A visible plan removes the 7 pm question of what to eat, which is exactly when takeaway usually wins.',
+                ],
+            },
+            {
+                heading: 'Batch Cooking in Under Two Hours',
+                subheading: 'Cook components, not complete meals',
+                paragraphs: [
+                    'On your planning day, cook one large tray of protein, a pot of grains or daal, and a tray of roasted vegetables at the same time. While the oven runs, wash salad leaves and portion out snacks.',
+                    'Store components separately so they can be combined differently each day. Chicken, rice, and vegetables can become a bowl on Monday, wraps on Tuesday, and a quick fried rice on Wednesday.',
+                    'Cooked food is generally best eaten within three to four days when it is cooled and refrigerated promptly. Freeze the portions you plan to eat later in the week.',
+                ],
+            },
+            {
+                heading: 'Eating Well at the Office and While Traveling',
+                paragraphs: [
+                    'In a canteen or restaurant, build the same plate you would at home: start with a protein, add vegetables or salad, and keep the starch to roughly a quarter of the plate.',
+                    'At airports and hotels, look for eggs, grilled chicken or fish, yogurt, fruit, and nuts. A hotel breakfast buffet can easily provide a high-protein start if you pass on the pastries.',
+                    'Long meetings and travel days often lead to skipped meals followed by an evening binge. Carry a planned snack and set a reminder to eat lunch, even if it is simple.',
+                ],
+            },
+            {
+                heading: 'Common Meal Planning Mistakes',
+                paragraphs: [
+                    'Planning too many new recipes at once is the most common reason plans collapse by Wednesday. Keep most meals familiar and add one new recipe a week.',
+                    'Forgetting snacks leaves a gap that vending machines and biscuits fill. Plan one or two snacks with protein or fiber, such as yogurt, fruit with nuts, or roasted chana.',
+                    'Building lunches around bread or rice alone leads to an afternoon slump. Check that every planned meal has a clear protein source before you shop.',
+                ],
+            },
+            {
+                heading: 'Keeping the Plan Affordable',
+                paragraphs: [
+                    'Lentils, chickpeas, eggs, seasonal vegetables, and frozen vegetables are some of the cheapest sources of protein and fiber, and they keep well.',
+                    'Buying staples like rice, oats, and lentils in larger quantities and cooking at home three or four extra nights a week usually costs far less than daily delivery.',
+                    'Check what is already in the fridge before shopping and plan meals around it. Using leftovers deliberately reduces waste, which is one of the hidden costs of healthy eating.',
+                ],
+            },
         ],
         articleFaqs: [
             {
@@ -530,23 +684,35 @@ export const blogPosts: BlogPost[] = [
                 question: 'How do I stay on track over weekends?',
                 answer: "Decide your restaurant strategy, hydration target, and protein anchors before Friday arrives, so one relaxed meal doesn't turn into three chaotic days.",
             },
+            {
+                id: 'simple-weekly-diet-planning-for-busy-professionals-faq-4',
+                question: 'How long does meal-prepped food last in the fridge?',
+                answer: 'Most cooked meals keep for about three to four days in the fridge if they are cooled and refrigerated promptly. Freeze anything you will not eat within that window.',
+            },
+            {
+                id: 'simple-weekly-diet-planning-for-busy-professionals-faq-5',
+                question: 'Is meal prepping good for weight loss?',
+                answer: 'For many people, yes. Having portioned, balanced meals ready reduces impulsive takeaway and makes calorie and protein targets easier to hit without daily decisions.',
+            },
         ],
         internalLinks: [
             { label: 'View custom diet blueprint service', to: '/services' },
             { label: 'Reserve a planning consultation', to: '/booking' },
+            { label: 'Read: high-protein breakfast ideas for fat loss', to: '/blog/best-high-protein-breakfast-for-fat-loss' },
         ],
     },
     {
         slug: 'diabetes-friendly-plate-method-for-busy-families',
         title: 'Diabetes-Friendly Plate Method for Busy Families',
-        seoTitle: 'Diabetes-Friendly Plate Method | Online Nutritionist',
+        seoTitle: 'Diabetes Plate Method: Easy Family Meals | Dietrix Fit',
         seoDescription:
             'Learn a diabetes-friendly plate method for family meals, blood sugar stability, portion control, and easier weekly nutrition decisions at home safely.',
         category: 'Health Conditions',
         excerpt:
             'Blood sugar support becomes easier when meals follow a repeatable plate structure instead of strict food fear.',
         publishedAt: '2026-03-28',
-        readTime: '8 min read',
+        updatedAt: '2026-12-23',
+        readTime: '4 min read',
         heroImage:
             'https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1200&q=80',
         sections: [
@@ -579,6 +745,47 @@ export const blogPosts: BlogPost[] = [
                     'These trends help a nutritionist refine meal timing and food pairings with much more confidence.',
                 ],
             },
+            {
+                heading: 'Plate Proportions in Practice',
+                subheading: 'Half, quarter, quarter',
+                paragraphs: [
+                    'The diabetes plate method promoted by organizations such as the American Diabetes Association fills half of a standard 9-inch plate with non-starchy vegetables, a quarter with lean protein, and a quarter with carbohydrate foods.',
+                    'In a Pakistani or South Asian meal, that might be half the plate as salad, sabzi, or cooked vegetables, a quarter as chicken, fish, eggs, or daal, and a quarter as one roti or a small portion of rice.',
+                    'Water or unsweetened drinks complete the plate. Sweetened tea, juice, and soft drinks raise blood sugar quickly and are one of the easiest areas to improve.',
+                ],
+            },
+            {
+                heading: 'Smarter Swaps for Common Family Meals',
+                paragraphs: [
+                    'Biryani and pulao: serve a smaller rice portion, add a large bowl of raita and salad, and take more chicken or meat relative to rice. Daal chawal: increase the daal and vegetables and reduce the rice.',
+                    'Roti: one medium whole-wheat or mixed-flour roti instead of two or three, with extra vegetables and protein to fill the plate. Adding besan or barley flour to the dough can raise the fiber content.',
+                    'Desserts and mithai: plan them for occasions, keep portions small, and eat them after a balanced meal rather than on an empty stomach.',
+                ],
+            },
+            {
+                heading: 'Timing, Snacks, and Walking After Meals',
+                paragraphs: [
+                    'Regular meal times help many people with diabetes avoid large swings. Long gaps followed by a very large dinner often produce the highest readings of the day.',
+                    'A short walk of 10 to 15 minutes after meals can reduce the rise in blood sugar after eating, and it is an easy habit for the whole family after dinner.',
+                    'If you use insulin or sulfonylurea tablets, skipping meals or cutting carbohydrates sharply can cause low blood sugar. Ask your doctor or diabetes educator how to adjust safely and how to treat a low.',
+                ],
+            },
+            {
+                heading: 'Reading Food Labels for Carbohydrates',
+                paragraphs: [
+                    'Look at total carbohydrate per serving first, then check the serving size, because many packets contain two or three servings.',
+                    'Added sugar can appear under names such as glucose syrup, dextrose, maltose, or corn syrup. The closer these are to the start of the ingredient list, the more the product contains.',
+                    'Sugar-free does not mean carbohydrate-free. Sugar-free biscuits and sweets often still contain flour and can raise blood sugar, so the total carbohydrate figure matters more than the claim on the front.',
+                ],
+            },
+            {
+                heading: 'Working With Your Diabetes Care Team',
+                paragraphs: [
+                    'HbA1c, usually checked every three to six months, reflects your average blood glucose over roughly the past three months. It is a better measure of whether the plan is working than any single day.',
+                    'Bring your food diary and glucose readings to appointments. Patterns such as high morning readings or post-dinner spikes help your doctor and nutritionist decide whether food, timing, or medication needs adjusting.',
+                    'Never stop or change diabetes medication on your own after improving your diet. If your readings improve, your doctor may lower the dose, which is a good outcome to plan for together.',
+                ],
+            },
         ],
         articleFaqs: [
             {
@@ -596,23 +803,35 @@ export const blogPosts: BlogPost[] = [
                 question: "Is one high blood sugar reading a sign the plan isn't working?",
                 answer: 'One reading is information, not a verdict — reviewing patterns around breakfast, late dinners, stress, sleep, and post-meal walking gives a much clearer picture.',
             },
+            {
+                id: 'diabetes-friendly-plate-method-for-busy-families-faq-4',
+                question: 'How much rice can a person with diabetes eat?',
+                answer: 'There is no single limit, but many plans start with about a quarter of the plate, roughly a cupped handful of cooked rice, alongside vegetables and protein. Readings two hours after the meal show what works for you.',
+            },
+            {
+                id: 'diabetes-friendly-plate-method-for-busy-families-faq-5',
+                question: 'Is walking after meals good for blood sugar?',
+                answer: 'Yes. A short 10 to 15 minute walk after eating can help reduce the rise in blood sugar after meals, and it is easy to build into family routines.',
+            },
         ],
         internalLinks: [
             { label: 'Explore medical nutrition therapy', to: '/services' },
             { label: 'Book diabetes nutrition support', to: '/booking' },
+            { label: 'Read: heart-healthy eating for cholesterol and blood pressure', to: '/blog/heart-healthy-diet-plan-for-cholesterol-and-blood-pressure' },
         ],
     },
     {
         slug: 'gut-health-meal-rhythm-for-bloating-relief',
         title: 'Gut Health Meal Rhythm for Bloating Relief',
-        seoTitle: 'Gut Health Meal Rhythm for Bloating Relief',
+        seoTitle: 'Diet for Bloating: Gut Health Meal Plan | Dietrix Fit',
         seoDescription:
             'Use meal timing, fiber progression, hydration, and symptom tracking to support better digestion and reduce bloating with calm daily structure at home.',
         category: 'Diet Plans',
         excerpt:
             'Gut health plans work better when fiber, timing, hydration, stress, and symptom tracking move together.',
         publishedAt: '2026-04-09',
-        readTime: '7 min read',
+        updatedAt: '2026-12-23',
+        readTime: '4 min read',
         heroImage:
             'https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?auto=format&fit=crop&w=1200&q=80',
         sections: [
@@ -639,6 +858,47 @@ export const blogPosts: BlogPost[] = [
                 ],
             },
             {
+                heading: 'Foods That Commonly Cause Bloating',
+                subheading: 'Common culprits, not universal rules',
+                paragraphs: [
+                    'Beans, lentils, onions, garlic, cabbage, and cauliflower contain fermentable carbohydrates that gut bacteria break down, producing gas. They are healthy foods, so the aim is to find your comfortable portion rather than avoid them completely.',
+                    'Fizzy drinks, chewing gum, eating quickly, and talking while eating all increase swallowed air. Sugar-free products containing sorbitol or other sugar alcohols can also cause bloating in sensitive people.',
+                    'Lactose can be a trigger if you are lactose intolerant. Yogurt and hard cheeses are often better tolerated than milk because they contain less lactose.',
+                ],
+            },
+            {
+                heading: 'A Gentle Day of Eating for a Bloated Gut',
+                paragraphs: [
+                    'Breakfast: oats cooked with milk or a lactose-free alternative, topped with a small banana or berries. Lunch: rice or roti with grilled chicken, fish, or eggs and well-cooked vegetables such as carrots, courgette, or spinach.',
+                    'Snack: plain yogurt with a few walnuts, or a small portion of grapes or kiwi. Dinner: soup or a light curry with soft-cooked vegetables, eaten at least two to three hours before bed.',
+                    'Drink water steadily through the day, chew slowly, and keep portions moderate. This is a calm starting point for observing symptoms, not a long-term restriction.',
+                ],
+            },
+            {
+                heading: 'Probiotics, Fermented Foods, and Low-FODMAP',
+                paragraphs: [
+                    'Yogurt, lassi, and other fermented foods are a simple way to include live cultures. Probiotic supplements show mixed results for bloating, and any benefit tends to depend on the specific strain and the person.',
+                    'The low-FODMAP diet is an evidence-based approach for irritable bowel syndrome, but it is meant to be short term, with foods reintroduced in stages. It works best with guidance from a dietitian to avoid unnecessary restriction.',
+                    'Avoid cutting out many foods at once based on online lists. Broad elimination can lower fiber intake, make eating stressful, and make it harder to identify the real trigger.',
+                ],
+            },
+            {
+                heading: 'Stress, Sleep, and the Gut-Brain Connection',
+                paragraphs: [
+                    'The gut and brain communicate closely, so stress, anxiety, and poor sleep can make bloating and digestive discomfort worse even when meals have not changed.',
+                    'Eating in a rush at a desk, skipping meals, then eating a large late dinner is a common pattern behind evening bloating. Sitting down for meals and slowing the pace can help.',
+                    'Gentle movement such as a short walk after meals, along with a regular sleep schedule, supports regular bowel habits and often eases bloating.',
+                ],
+            },
+            {
+                heading: 'Building Up Fiber Without Discomfort',
+                paragraphs: [
+                    'Many adults eat well below the commonly recommended 25 to 30 grams of fiber a day. Closing that gap usually improves regularity and gut health, but the pace matters.',
+                    'Add one extra serving of a fiber-rich food every few days, such as a spoon of oats, half a cup of lentils, or an extra portion of vegetables, and give your gut time to adjust before adding more.',
+                    'Drink more water as fiber increases, spread fiber across meals rather than eating it all at once, and choose cooked vegetables over large raw salads while your gut settles.',
+                ],
+            },
+            {
                 heading: 'Know When to Get Support',
                 paragraphs: [
                     'Persistent pain, unexplained weight loss, blood in stool, or severe symptoms should be discussed with a qualified medical professional.',
@@ -662,23 +922,35 @@ export const blogPosts: BlogPost[] = [
                 question: 'When should bloating be checked by a doctor instead of a nutritionist?',
                 answer: 'Persistent pain, unexplained weight loss, blood in stool, or severe symptoms should be reviewed by a qualified medical professional — nutrition coaching supports day-to-day structure, not red-flag symptoms.',
             },
+            {
+                id: 'gut-health-meal-rhythm-for-bloating-relief-faq-4',
+                question: 'Which foods help reduce bloating?',
+                answer: 'There is no single anti-bloating food, but moderate portions, well-cooked vegetables, enough water, slow eating, and fermented foods like yogurt help many people. Identifying your own triggers matters most.',
+            },
+            {
+                id: 'gut-health-meal-rhythm-for-bloating-relief-faq-5',
+                question: 'Should I try a low-FODMAP diet for bloating?',
+                answer: 'It can help people with irritable bowel syndrome, but it is a short-term, staged elimination best done with a dietitian. Try simple changes to meal rhythm and portions first.',
+            },
         ],
         internalLinks: [
             { label: 'See custom diet blueprint service', to: '/services' },
             { label: 'Ask about gut nutrition support', to: '/contact' },
+            { label: 'Read: weekly meal planning for busy professionals', to: '/blog/simple-weekly-diet-planning-for-busy-professionals' },
         ],
     },
     {
         slug: 'ramadan-nutrition-plan-for-energy-and-fat-loss',
         title: 'Ramadan Nutrition Plan for Energy and Fat Loss',
-        seoTitle: 'Ramadan Nutrition Plan for Energy and Fat Loss',
+        seoTitle: 'Ramadan Diet Plan for Energy & Fat Loss | Dietrix Fit',
         seoDescription:
             'Build a balanced Ramadan nutrition plan for suhoor, iftar, hydration, energy, digestion, and sustainable fat-loss support without rebound cravings daily.',
         category: 'Weight Loss',
         excerpt:
             'Fasting routines can support health goals when suhoor, iftar, hydration, and protein are planned with intention.',
         publishedAt: '2026-02-08',
-        readTime: '8 min read',
+        updatedAt: '2026-12-23',
+        readTime: '4 min read',
         heroImage:
             'https://images.unsplash.com/photo-1543352634-a1c51d9f1fa7?auto=format&fit=crop&w=1200&q=80',
         sections: [
@@ -711,6 +983,48 @@ export const blogPosts: BlogPost[] = [
                     'Light walking after iftar can support digestion and glucose control without adding pressure during fasting hours.',
                 ],
             },
+            {
+                heading: 'A Sample Ramadan Meal Plan',
+                subheading: 'Suhoor, iftar, and a light evening snack',
+                paragraphs: [
+                    'Suhoor: two eggs or a bowl of yogurt with oats, one whole-wheat roti or a paratha made with minimal oil, a piece of fruit, and two glasses of water. Go easy on very salty foods, which increase thirst during the day.',
+                    'Iftar: break the fast with water and one or two dates, pause for prayer or a few minutes, then eat soup, salad, and a balanced plate with protein, vegetables, and a measured portion of rice or roti.',
+                    'Later in the evening, if you are hungry: a light snack such as fruit with yogurt or a small handful of nuts, rather than a second large meal.',
+                ],
+            },
+            {
+                heading: 'Smarter Iftar Swaps',
+                subheading: 'Keep the tradition and reduce the oil',
+                paragraphs: [
+                    'Pakoras and samosas can be baked or air-fried, or enjoyed as one or two pieces alongside a larger plate of fruit chaat and salad rather than as the main meal.',
+                    'Chana chaat, lentil soup, grilled tikka, and dahi baray made with less sugar are filling iftar options with more protein and fiber.',
+                    'Sweet drinks like rooh afza and sugary juices add a lot of sugar quickly. Dilute them, use smaller glasses, or choose water, lemon water, or milk on most days.',
+                ],
+            },
+            {
+                heading: 'Exercise During Ramadan',
+                paragraphs: [
+                    'Light to moderate exercise is usually best timed shortly before iftar or a couple of hours after it, so you can rehydrate and eat soon afterwards. Intense training while fasting in hot weather raises the risk of dehydration.',
+                    'Strength training two or three times a week helps preserve muscle during Ramadan. Keep sessions shorter and aim to maintain strength rather than chase new records.',
+                    'A 15 to 20 minute walk after iftar or after taraweeh is an easy way to stay active without strain.',
+                ],
+            },
+            {
+                heading: 'Sleep and Energy During Ramadan',
+                paragraphs: [
+                    'Sleep is often split and shortened during Ramadan, which increases hunger and cravings the next evening. Protecting total sleep time is as important as the food itself.',
+                    'Many people do well with a core sleep block after taraweeh, a short sleep after suhoor where possible, and a brief afternoon nap of 20 to 30 minutes.',
+                    'Avoid relying on several cups of strong tea late at night for energy. Caffeine late in the evening makes it harder to fall asleep and can increase thirst the next day.',
+                ],
+            },
+            {
+                heading: 'Who Should Get Medical Advice Before Fasting',
+                paragraphs: [
+                    'People with diabetes, especially those using insulin or sulfonylureas, have a higher risk of low and high blood sugar while fasting. Speak with your doctor before Ramadan about whether fasting is safe and how to adjust medication.',
+                    'Pregnant or breastfeeding women, people with kidney or heart disease, anyone with a history of eating disorders, and older adults taking several medicines should also get personal advice before fasting.',
+                    'Break the fast and seek help if you feel dizzy, confused, or faint, or have signs of very low blood sugar. Islamic guidance allows exemptions for people whose health would be harmed by fasting.',
+                ],
+            },
         ],
         articleFaqs: [
             {
@@ -728,23 +1042,35 @@ export const blogPosts: BlogPost[] = [
                 question: 'Does Ramadan fasting make it harder to keep protein intake up?',
                 answer: 'Protein intake often drops because meals become snack-heavy, so anchoring both suhoor and iftar with a clear protein source is important for maintaining fullness and muscle.',
             },
+            {
+                id: 'ramadan-nutrition-plan-for-energy-and-fat-loss-faq-4',
+                question: 'Can I lose weight during Ramadan?',
+                answer: 'Yes, many people can, as long as iftar and late-night snacks do not replace the calories saved during the day. Protein at suhoor and iftar, fewer fried foods, and walking after iftar make fat loss more likely.',
+            },
+            {
+                id: 'ramadan-nutrition-plan-for-energy-and-fat-loss-faq-5',
+                question: 'Is it safe to fast in Ramadan with diabetes?',
+                answer: 'It depends on your type of diabetes, your medication, and your overall health. People using insulin or sulfonylureas have a higher risk of low blood sugar, so speak with your doctor before Ramadan to plan doses and monitoring.',
+            },
         ],
         internalLinks: [
             { label: 'Start a weight loss coaching plan', to: '/services' },
             { label: 'Book Ramadan nutrition consultation', to: '/booking' },
+            { label: 'Read: the diabetes-friendly plate method', to: '/blog/diabetes-friendly-plate-method-for-busy-families' },
         ],
     },
     {
         slug: 'heart-healthy-diet-plan-for-cholesterol-and-blood-pressure',
         title: 'Heart-Healthy Diet Plan for Cholesterol and Blood Pressure Control',
-        seoTitle: 'Heart-Healthy Diet Plan Online | Dietrix Fit',
+        seoTitle: 'Diet Plan for Cholesterol & Blood Pressure | Dietrix Fit',
         seoDescription:
             'Build a heart-healthy diet plan that lowers LDL cholesterol and blood pressure with fiber, healthy fats, sodium control, and sustainable meal structure.',
         category: 'Health Conditions',
         excerpt:
             'Heart health improves through direction, not deprivation. Fiber, potassium, and the right fats do more than any single "superfood."',
         publishedAt: '2026-05-14',
-        readTime: '8 min read',
+        updatedAt: '2026-12-23',
+        readTime: '5 min read',
         heroImage:
             'https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1200&q=80',
         sections: [
@@ -778,6 +1104,46 @@ export const blogPosts: BlogPost[] = [
                 ],
             },
             {
+                heading: 'A Heart-Healthy Day of Eating',
+                paragraphs: [
+                    'Breakfast: oats cooked with milk, topped with berries and a spoon of ground flaxseed or chopped walnuts. Lunch: a lentil or chickpea salad with olive oil dressing and whole-grain bread or brown rice.',
+                    'Snack: an apple or banana with a small handful of unsalted nuts. Dinner: grilled or baked fish, or chicken, with plenty of vegetables and a small portion of whole grains.',
+                    'Season with herbs, lemon, garlic, and spices instead of extra salt. Within a few weeks, taste buds adjust and lower-salt food starts to taste normal.',
+                ],
+            },
+            {
+                heading: 'Making South Asian Meals Heart-Friendly',
+                paragraphs: [
+                    'Cook with less ghee and butter, and use measured amounts of oils such as canola, olive, or mustard oil. A tablespoon per family dish instead of free pouring makes a large difference over a week.',
+                    'Choose grilled tikka, daal, and vegetable curries more often than fried or cream-based dishes, and limit processed meats and fatty cuts of red meat.',
+                    'Watch the hidden salt in achar, papad, salty snacks, instant noodles, and restaurant food. Common guidance advises staying below about 2,300 mg of sodium a day, with lower targets often recommended for people with high blood pressure.',
+                ],
+            },
+            {
+                heading: 'The DASH and Mediterranean Patterns',
+                paragraphs: [
+                    'The DASH eating plan (Dietary Approaches to Stop Hypertension) was designed to lower blood pressure. It emphasizes vegetables, fruit, low-fat dairy, whole grains, legumes, and nuts, with less sodium and added sugar.',
+                    'The Mediterranean pattern, built on olive oil, vegetables, legumes, fish, nuts, and whole grains, is consistently linked with lower cardiovascular risk in research.',
+                    'You do not need to eat Mediterranean food to benefit. The same principles apply to daal, sabzi, chickpeas, yogurt, fish, and whole-wheat roti.',
+                ],
+            },
+            {
+                heading: 'Lifestyle Habits Beyond the Plate',
+                paragraphs: [
+                    'Regular physical activity, such as at least 150 minutes of moderate exercise a week, supports healthier blood pressure and cholesterol alongside diet.',
+                    'Stopping smoking, limiting alcohol, and sleeping seven to nine hours a night each improve heart health independently of food choices.',
+                    'If you take blood pressure or cholesterol medication, keep taking it as prescribed. Diet can improve your numbers, and your doctor can decide whether the dose should change.',
+                ],
+            },
+            {
+                heading: 'Reading Labels for Salt and Fat',
+                paragraphs: [
+                    'Check sodium per serving and compare similar products; the difference between brands of bread, sauces, or soups can be large.',
+                    'Avoid products listing partially hydrogenated oils. Trans fats raise LDL cholesterol and lower HDL, and vanaspati or banaspati ghee has traditionally been a major source in South Asian cooking, so choose liquid vegetable oils instead.',
+                    'Low-fat or diet labels do not guarantee a heart-healthy product. Look at the full label for saturated fat, sodium, and added sugar together.',
+                ],
+            },
+            {
                 heading: 'What to Track Over Time',
                 paragraphs: [
                     'Blood pressure readings, waist circumference, and lipid panel results (LDL, HDL, triglycerides) every 3 months give a clearer picture than daily weight alone.',
@@ -801,23 +1167,35 @@ export const blogPosts: BlogPost[] = [
                 question: 'How often should I eat fish for heart health?',
                 answer: 'Aim for fatty fish like salmon, mackerel, or sardines twice a week to supply omega-3s that support healthy triglyceride levels.',
             },
+            {
+                id: 'heart-healthy-diet-plan-for-cholesterol-and-blood-pressure-faq-4',
+                question: 'Is ghee bad for cholesterol?',
+                answer: 'Ghee is high in saturated fat, which can raise LDL cholesterol. It does not have to be banned, but people managing cholesterol do better using small, measured amounts and cooking mostly with unsaturated oils.',
+            },
+            {
+                id: 'heart-healthy-diet-plan-for-cholesterol-and-blood-pressure-faq-5',
+                question: 'What is the DASH diet?',
+                answer: 'DASH (Dietary Approaches to Stop Hypertension) is an eating pattern rich in vegetables, fruit, whole grains, legumes, nuts, and low-fat dairy, with less sodium and added sugar. It was developed to lower blood pressure.',
+            },
         ],
         internalLinks: [
             { label: 'Explore heart-healthy nutrition coaching', to: '/services' },
             { label: 'Book a heart-health consultation', to: '/booking' },
+            { label: 'Read: the diabetes-friendly plate method', to: '/blog/diabetes-friendly-plate-method-for-busy-families' },
         ],
     },
     {
         slug: 'thyroid-friendly-nutrition-for-hypothyroidism',
         title: 'Thyroid-Friendly Nutrition: What to Eat for Hypothyroidism',
-        seoTitle: 'Thyroid-Friendly Diet Plan | Dietrix Fit',
+        seoTitle: 'Hypothyroidism Diet Plan: What to Eat | Dietrix Fit',
         seoDescription:
             'Learn thyroid-friendly nutrition for hypothyroidism — iodine, selenium, and iron-aware meal planning, medication timing, and foods that support energy.',
         category: 'Health Conditions',
         excerpt:
             'Thyroid nutrition works best as steady support around your treatment, not a replacement for it. Timing and specific nutrients matter more than any food to avoid.',
         publishedAt: '2026-06-22',
-        readTime: '8 min read',
+        updatedAt: '2026-12-23',
+        readTime: '5 min read',
         heroImage:
             'https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1200&q=80',
         sections: [
@@ -851,6 +1229,46 @@ export const blogPosts: BlogPost[] = [
                 ],
             },
             {
+                heading: 'A Thyroid-Friendly Day of Eating',
+                paragraphs: [
+                    'Morning: take your thyroid medication with water on an empty stomach, then wait 30 to 60 minutes. Breakfast can then be eggs with vegetables and whole-grain toast, or yogurt with fruit and nuts.',
+                    'Lunch: grilled fish or chicken, or a lentil dish, with rice or roti and a large serving of cooked vegetables. Snack: fruit with a small handful of nuts.',
+                    'Dinner: a protein-based curry or stir-fry with vegetables. If you take calcium or iron supplements, take them later in the day, well apart from your thyroid medication.',
+                ],
+            },
+            {
+                heading: 'Coffee, Soy, and Other Timing Questions',
+                paragraphs: [
+                    'Coffee taken at the same time as levothyroxine can reduce how much of the medicine is absorbed. Waiting 30 to 60 minutes after your dose before coffee or breakfast is the usual advice.',
+                    'Soy foods may affect absorption for some people. You generally do not need to avoid soy, but keep your intake consistent and away from your dose so your doctor can set the right dose.',
+                    'Consistency is the key principle. Taking the medication at the same time each day, in the same way, makes lab results more reliable and dose changes easier to judge.',
+                ],
+            },
+            {
+                heading: 'Brazil Nuts, Selenium, and Supplement Caution',
+                paragraphs: [
+                    'Brazil nuts are very high in selenium, and one or two can provide a full day\'s needs. Eating many every day, or combining them with selenium supplements, can lead to excess intake.',
+                    'Iodine supplements and kelp tablets are not recommended without medical advice. Where iodized salt is used, most people get enough iodine, and too much can worsen some thyroid conditions.',
+                    'Biotin supplements, often sold for hair and nails, can interfere with thyroid blood tests. Tell your doctor if you take biotin, because you may be asked to stop it for a few days before testing.',
+                ],
+            },
+            {
+                heading: 'Managing Weight With Hypothyroidism',
+                paragraphs: [
+                    'Untreated hypothyroidism can contribute to weight gain, but once thyroid levels are well controlled, weight responds to the same principles as for anyone else: a moderate calorie deficit, enough protein, and regular activity.',
+                    'Fatigue can drive snacking and reduce movement. Planned meals with protein and fiber, plus a regular sleep schedule, help manage both energy and appetite.',
+                    'If your weight changes quickly, or symptoms such as tiredness, feeling cold, or constipation return despite treatment, ask your doctor to recheck your thyroid levels.',
+                ],
+            },
+            {
+                heading: 'Hashimoto\'s and Autoimmune Thyroid Questions',
+                paragraphs: [
+                    'In countries where iodine intake is adequate, the most common cause of hypothyroidism is Hashimoto\'s thyroiditis, an autoimmune condition. Treatment is usually the same thyroid hormone replacement.',
+                    'No single diet has been proven to cure Hashimoto\'s. A balanced eating pattern with enough protein, fiber, iron, and vitamin D supports overall health and energy.',
+                    'Celiac disease is more common in people with autoimmune thyroid disease. If you have digestive symptoms, anemia, or poor medication absorption, ask your doctor whether celiac testing is appropriate before removing gluten.',
+                ],
+            },
+            {
                 heading: 'What to Track With Your Doctor',
                 paragraphs: [
                     'TSH, free T4, and sometimes free T3 lab values guide medication dosing — nutrition changes should be reviewed alongside these results, not instead of them.',
@@ -874,23 +1292,35 @@ export const blogPosts: BlogPost[] = [
                 question: 'Should I go gluten-free for my thyroid?',
                 answer: 'Only if you also have celiac disease or a diagnosed gluten sensitivity — without one of those, cutting gluten adds restriction without a proven thyroid benefit.',
             },
+            {
+                id: 'thyroid-friendly-nutrition-for-hypothyroidism-faq-4',
+                question: 'Can I drink coffee with thyroid medication?',
+                answer: 'It is best to wait 30 to 60 minutes after taking levothyroxine before having coffee, because coffee taken at the same time can reduce how well the medicine is absorbed.',
+            },
+            {
+                id: 'thyroid-friendly-nutrition-for-hypothyroidism-faq-5',
+                question: 'Should I take iodine or kelp supplements for hypothyroidism?',
+                answer: 'Not without medical advice. Most people who use iodized salt get enough iodine, and excess iodine can worsen some thyroid conditions.',
+            },
         ],
         internalLinks: [
             { label: 'See our thyroid-aware nutrition coaching', to: '/services' },
             { label: 'Talk to our nutritionist about your labs', to: '/contact' },
+            { label: 'Read: heart-healthy eating for cholesterol and blood pressure', to: '/blog/heart-healthy-diet-plan-for-cholesterol-and-blood-pressure' },
         ],
     },
     {
         slug: 'sports-nutrition-basics-for-strength-training-and-recovery',
         title: 'Sports Nutrition Basics for Strength Training and Recovery',
-        seoTitle: 'Sports Nutrition Coaching Online | Dietrix Fit',
+        seoTitle: 'Nutrition for Strength Training & Recovery | Dietrix Fit',
         seoDescription:
             'Sports nutrition basics for strength training — protein targets, pre and post-workout meals, hydration, and recovery nutrition that actually moves the needle.',
         category: 'Diet Plans',
         excerpt:
             'Performance nutrition is mostly about daily protein and consistent fueling. Pre-workout snacks and supplements matter far less than most people assume.',
         publishedAt: '2026-07-30',
-        readTime: '7 min read',
+        updatedAt: '2026-12-23',
+        readTime: '5 min read',
         heroImage:
             'https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?auto=format&fit=crop&w=1200&q=80',
         sections: [
@@ -930,6 +1360,47 @@ export const blogPosts: BlogPost[] = [
                     'No supplement compensates for inconsistent training, inadequate sleep, or a protein-deficient diet, so build the fundamentals first.',
                 ],
             },
+            {
+                heading: 'Protein Targets in Real Food',
+                subheading: 'What 1.6 to 2.2 g/kg looks like',
+                paragraphs: [
+                    'For a 70-kilogram person, 1.6 to 2.2 grams per kilogram works out to about 110 to 155 grams of protein a day, or roughly 30 to 40 grams at each of four meals.',
+                    'Approximate amounts: 100 grams of cooked chicken breast gives about 30 grams of protein, a 170-gram pot of Greek yogurt about 15 to 20 grams, two eggs about 12 grams, and a cup of cooked lentils about 18 grams.',
+                    'Vegetarian lifters can reach the same targets with dairy, eggs, tofu, lentils, chickpeas, and a protein powder, combining sources across the day.',
+                ],
+            },
+            {
+                heading: 'Carbohydrates Are Training Fuel',
+                paragraphs: [
+                    'Carbohydrate is the main fuel for hard sets and high-intensity work. Rice, roti, oats, potatoes, fruit, and pasta all help replenish muscle glycogen.',
+                    'Needs scale with training volume. People lifting three or four times a week often do well with moderate carbohydrate, while athletes doing long or twice-daily sessions need more.',
+                    'Very low-carbohydrate diets make heavy training feel harder for many people. If performance drops, adding carbohydrate around training is often the first fix.',
+                ],
+            },
+            {
+                heading: 'A Sample Training Day',
+                paragraphs: [
+                    'Breakfast: eggs with whole-grain toast and fruit, or oats with milk and a scoop of whey. Lunch: a chicken or chickpea rice bowl with vegetables. Two to three hours before training: yogurt with banana and honey, or a smaller rice and chicken portion.',
+                    'After training: a protein shake with fruit, or a full meal within a couple of hours. Dinner: fish, lean meat, paneer, or daal with roti or potatoes and a large serving of vegetables.',
+                    'Before bed, a protein-rich snack such as milk, yogurt, or cottage cheese can help you reach your daily target.',
+                ],
+            },
+            {
+                heading: 'Rest Days: Should You Eat Less?',
+                paragraphs: [
+                    'Keep protein the same on rest days. Muscle repair continues for a day or two after training, so recovery still depends on your daily protein target.',
+                    'Carbohydrate can come down slightly on rest days if you are trying to lose fat, but large swings are not necessary for most recreational lifters.',
+                    'Very low intake on rest days can leave you under-fueled for the next session. If workouts feel flat after a rest day, look at how much you ate the day before.',
+                ],
+            },
+            {
+                heading: 'Nutrition for Fat Loss Versus Muscle Gain',
+                paragraphs: [
+                    'To gain muscle, a small calorie surplus of around 200 to 300 calories a day, combined with progressive training, supports growth while limiting fat gain.',
+                    'To lose fat while keeping muscle, use a moderate deficit, keep protein toward the higher end of the range, and keep lifting heavy. Losing about 0.5 to 1 percent of body weight per week is a common target.',
+                    'Beginners can often build muscle and lose fat at the same time. Track strength, measurements, and how clothes fit rather than relying only on the scale.',
+                ],
+            },
         ],
         articleFaqs: [
             {
@@ -947,23 +1418,35 @@ export const blogPosts: BlogPost[] = [
                 question: 'Are supplements necessary for muscle growth?',
                 answer: 'Creatine monohydrate and a protein supplement to close daily protein gaps are the most evidence-backed options, but no supplement replaces consistent training, sleep, and a protein-adequate diet.',
             },
+            {
+                id: 'sports-nutrition-basics-for-strength-training-and-recovery-faq-4',
+                question: 'How many calories should I eat to build muscle?',
+                answer: 'A small surplus of about 200 to 300 calories above maintenance, with enough protein and progressive training, supports muscle gain while limiting fat gain.',
+            },
+            {
+                id: 'sports-nutrition-basics-for-strength-training-and-recovery-faq-5',
+                question: 'Can I build muscle on a vegetarian diet?',
+                answer: 'Yes. Dairy, eggs, tofu, lentils, chickpeas, and protein powder can meet a 1.6 to 2.2 g/kg protein target when combined across the day.',
+            },
         ],
         internalLinks: [
             { label: 'Explore performance nutrition coaching', to: '/services' },
             { label: 'Book a sports nutrition consultation', to: '/booking' },
+            { label: 'Read: high-protein breakfast ideas', to: '/blog/best-high-protein-breakfast-for-fat-loss' },
         ],
     },
     {
         slug: 'plant-based-weight-loss-meal-plan-for-beginners',
         title: 'Plant-Based Weight Loss: A Practical Meal Plan for Beginners',
-        seoTitle: 'Plant-Based Weight Loss Plan | Dietrix Fit',
+        seoTitle: 'Plant-Based Weight Loss Meal Plan | Dietrix Fit',
         seoDescription:
             'A practical plant-based weight loss meal plan for beginners covering protein sources, meal structure, and common mistakes that stall fat loss.',
         category: 'Weight Loss',
         excerpt:
             'Plant-based weight loss fails most often from too little protein, not too many carbs. Fix the protein gap first and the rest gets easier.',
         publishedAt: '2026-09-05',
-        readTime: '7 min read',
+        updatedAt: '2026-12-23',
+        readTime: '5 min read',
         heroImage:
             'https://images.unsplash.com/photo-1467453678174-768ec283a940?auto=format&fit=crop&w=1200&q=80',
         sections: [
@@ -1003,6 +1486,47 @@ export const blogPosts: BlogPost[] = [
                     'Repeat simple templates like this for 2 to 3 weeks before adjusting — consistency reveals what is actually working better than frequent recipe changes.',
                 ],
             },
+            {
+                heading: 'Plant Protein Portions',
+                subheading: 'Approximate protein per serving',
+                paragraphs: [
+                    'A cup of cooked lentils or chickpeas provides around 15 to 18 grams of protein, 150 grams of firm tofu about 15 to 20 grams, a cup of shelled edamame around 17 grams, and 100 grams of tempeh about 19 grams.',
+                    'Smaller contributors add up: soy milk gives about 7 to 8 grams per cup, and a slice of whole-grain bread, a tablespoon of peanut butter, or a small handful of nuts each adds a few grams.',
+                    'If you are vegetarian rather than vegan, Greek yogurt, paneer, milk, and eggs make protein targets much easier to reach.',
+                ],
+            },
+            {
+                heading: 'A Plant-Based Grocery List',
+                paragraphs: [
+                    'Proteins: lentils, chickpeas, black beans, kidney beans, tofu, tempeh, edamame, soy milk, and a plant protein powder if needed. Grains and starches: oats, brown rice, whole-wheat roti or bread, quinoa, and potatoes.',
+                    'Vegetables and fruit: leafy greens, broccoli, peppers, tomatoes, carrots, frozen mixed vegetables, berries, bananas, and citrus. Fats: nuts, seeds, avocado, olive oil, and tahini.',
+                    'Flavor: garlic, ginger, cumin, garam masala, chili, lemon, soy sauce, and fresh herbs. A well-stocked spice shelf makes simple legumes and vegetables satisfying.',
+                ],
+            },
+            {
+                heading: 'Plant-Based Eating in South Asian Kitchens',
+                paragraphs: [
+                    'Daal, chana masala, rajma, and lobia are familiar, affordable plant proteins. Increase the legume portion and reduce the rice or roti to make these meals more filling for fewer calories.',
+                    'Use a measured amount of oil in the tarka rather than generous ghee, and add vegetables to daal for extra volume and fiber.',
+                    'Soya chunks are a low-cost, high-protein option that absorbs curry flavors well and works in pulao, keema-style dishes, and stir-fries.',
+                ],
+            },
+            {
+                heading: 'Common Beginner Mistakes',
+                paragraphs: [
+                    'Replacing meat with extra bread, pasta, or rice rather than a plant protein leaves meals low in protein and makes hunger harder to control.',
+                    'Nuts, seeds, oils, and avocado are healthy but calorie-dense. Measure them for the first few weeks, because generous portions are the most common reason plant-based weight loss stalls.',
+                    'Going from a low-fiber diet to large amounts of beans and raw vegetables overnight often causes bloating. Increase legumes and fiber gradually over two to three weeks.',
+                ],
+            },
+            {
+                heading: 'Tracking Progress and Adjusting',
+                paragraphs: [
+                    'Weigh yourself a few times a week and look at the weekly average alongside waist measurements. A loss of about 0.5 to 1 kilogram a week is a sustainable pace for most people.',
+                    'If weight loss stalls for three to four weeks, check portions of oils, nuts, and grains first, because these are the most calorie-dense plant foods.',
+                    'If you feel unusually tired, notice hair loss, or are unsure about your nutrient intake, ask your doctor about checking vitamin B12, iron, and vitamin D levels.',
+                ],
+            },
         ],
         articleFaqs: [
             {
@@ -1020,10 +1544,21 @@ export const blogPosts: BlogPost[] = [
                 question: 'What nutrients should I watch on a plant-based diet?',
                 answer: 'Vitamin B12, iron, zinc, calcium, and omega-3s need deliberate planning — a B12 supplement is considered necessary for anyone eating no animal products.',
             },
+            {
+                id: 'plant-based-weight-loss-meal-plan-for-beginners-faq-4',
+                question: 'How do vegans get enough protein for weight loss?',
+                answer: 'By building every meal around a protein source such as tofu, tempeh, lentils, chickpeas, edamame, or soy milk, and adding a plant protein powder if needed to reach about 1.2 to 1.6 g/kg a day.',
+            },
+            {
+                id: 'plant-based-weight-loss-meal-plan-for-beginners-faq-5',
+                question: 'Is a plant-based diet good for weight loss?',
+                answer: 'It can be, because whole plant foods are high in fiber and filling. Results still depend on portions and protein; processed vegan foods and large amounts of oil can stall progress.',
+            },
         ],
         internalLinks: [
             { label: 'Start a plant-based weight loss plan', to: '/services' },
             { label: 'Book a plant-based nutrition consultation', to: '/booking' },
+            { label: 'Read: sports nutrition for strength training', to: '/blog/sports-nutrition-basics-for-strength-training-and-recovery' },
         ],
     },
 ]

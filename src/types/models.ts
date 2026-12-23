@@ -116,4 +116,8 @@ export type SiteMeta = {
     type?: 'website' | 'article' | 'profile'
     robots?: string
     image?: string
+    imageAlt?: string
+    publishedTime?: string
+    modifiedTime?: string
+    section?: string
 }
