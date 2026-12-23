@@ -42,11 +42,13 @@ using both words.
 
 ## Content gaps, in priority order
 
-1. **Thin articles.** Each article body is about 250–300 words. Health
-   (YMYL) queries are usually won by pages of 1,200–2,000 words. Grow each
-   article to cover meal examples, a sample day, common mistakes and when to
-   see a doctor. The visible "7–8 min read" labels also overstate the current
-   length.
+1. **Article depth (partly done, December 2026).** Every article now has
+   9–10 sections, 5 FAQs, a sample day or week, South Asian food examples,
+   common mistakes, when to see a doctor, and a related-article link. That is
+   about 840–1,060 words of unique copy per article, up from 250–300.
+   Competitive health queries are often won by pages of 1,200–2,000 words,
+   so the PCOS, diabetes and weight-loss articles are the best ones to grow
+   next. The nutritionist should review all medical wording.
 2. **Pakistan-specific articles** (these topics are already in
    `contentClusters` but no articles exist yet): Pakistani diet plan for
    weight loss with roti and rice, PCOS diet plan Pakistan, diabetes diet
