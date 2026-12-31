@@ -1,13 +1,13 @@
 # Dietrix Fit
 
-> Dietrix Fit is a 100% online nutrition practice led by Dn. Rimsha Naseer, Certified Clinical Nutritionist (M.Sc. Clinical Nutrition, Certified Diabetes Educator, PCOS & Hormonal Health Specialist, Sports Nutrition Foundation Credential; 9+ years experience). It provides personalized diet plans and 1-on-1 online nutrition consultations for weight loss, PCOS, diabetes, thyroid, heart health, gut health and sports nutrition, for clients in Pakistan and worldwide.
+> Dietrix Fit is a 100% online nutrition practice led by Dn. Rimsha Naseer, Certified Clinical Nutritionist (M.Sc. Clinical Nutrition, Certified Diabetes Educator, PCOS & Hormonal Health Specialist, Sports Nutrition Foundation Credential; 9+ years experience). It provides personalized diet plans and 1-on-1 online nutrition consultations for weight loss, PCOS, diabetes, thyroid, heart health, gut health and sports nutrition, for clients worldwide.
 
 Key facts:
 - Website: https://dietrixfit.com
 - Format: remote-only consultations, personalized meal plans and weekly check-ins; no physical clinic.
 - Founder and lead nutritionist: Dn. Rimsha Naseer (https://dietrixfit.com/about)
 - Plans start at $99 (one-time Starter Reset); see https://dietrixfit.com/services for current pricing.
-- Serves: Pakistan, United Kingdom, England, United States, Canada, Germany, France, Saudi Arabia / KSA, Dubai / UAE, Australia, World.
+- Serves: United States, United Kingdom, England, Canada, Germany, France, Saudi Arabia / KSA, Dubai / UAE, Australia, Pakistan, World.
 - Food context: plans can include South Asian staples such as roti, rice, curry and lentils with planned portions.
 
 ## Services

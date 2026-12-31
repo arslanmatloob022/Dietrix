@@ -379,7 +379,7 @@ export const blogPosts: BlogPost[] = [
                 heading: 'Desi Breakfasts Made Higher in Protein',
                 subheading: 'Keep the foods you enjoy and change the ratios',
                 paragraphs: [
-                    'Paratha with sweet tea is a common breakfast across Pakistan and South Asia, but it is mostly refined flour and fat with little protein. One whole-wheat roti with egg bhurji or a vegetable omelette keeps the familiar taste and roughly doubles the protein.',
+                    'Paratha with sweet tea is a common breakfast across South Asia, but it is mostly refined flour and fat with little protein. One whole-wheat roti with egg bhurji or a vegetable omelette keeps the familiar taste and roughly doubles the protein.',
                     'Chana chaat, moong dal chilla, and besan cheela are strong choices because legumes bring protein and fiber together. Serve them with a bowl of yogurt or raita to move the meal into the 25-gram range.',
                     'If halwa puri or nihari is part of a weekend tradition, plan it as an occasional meal rather than a weekly default, and keep the rest of that day lighter and protein-forward.',
                 ],
@@ -750,7 +750,7 @@ export const blogPosts: BlogPost[] = [
                 subheading: 'Half, quarter, quarter',
                 paragraphs: [
                     'The diabetes plate method promoted by organizations such as the American Diabetes Association fills half of a standard 9-inch plate with non-starchy vegetables, a quarter with lean protein, and a quarter with carbohydrate foods.',
-                    'In a Pakistani or South Asian meal, that might be half the plate as salad, sabzi, or cooked vegetables, a quarter as chicken, fish, eggs, or daal, and a quarter as one roti or a small portion of rice.',
+                    'In a South Asian meal, that might be half the plate as salad, sabzi, or cooked vegetables, a quarter as chicken, fish, eggs, or daal, and a quarter as one roti or a small portion of rice.',
                     'Water or unsweetened drinks complete the plate. Sweetened tea, juice, and soft drinks raise blood sugar quickly and are one of the easiest areas to improve.',
                 ],
             },

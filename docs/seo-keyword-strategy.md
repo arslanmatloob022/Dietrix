@@ -12,7 +12,7 @@ other. Each page now owns one intent.
 
 | Page | Primary keyword | Supporting terms |
 |---|---|---|
-| `/` | online dietitian / nutritionist Pakistan | online nutritionist UK, USA; personalized diet plan |
+| `/` | online nutritionist / online dietitian (worldwide) | weight loss, PCOS, diabetes; personalized diet plan |
 | `/services` | diet plans for weight loss, PCOS, diabetes | custom diet plan, online diet plan pricing |
 | `/booking` | book online dietitian consultation | online nutrition consultation |
 | `/about` | Rimsha Naseer nutritionist | clinical nutritionist, diabetes educator |
@@ -20,10 +20,9 @@ other. Each page now owns one intent.
 | `/testimonials` | Dietrix Fit reviews | diet plan results |
 | `/contact` | contact Dietrix Fit | WhatsApp nutritionist |
 
-**Why "dietitian":** in Pakistan, people search "dietitian" (for example "online
-dietitian", "best dietitian in Lahore") about as often as "nutritionist" or
-more. The site used to say only "nutritionist". The "Dn." prefix supports
-using both words.
+**Target market: worldwide (decided December 2026).** Pakistan is one market
+among many, not the primary one. Use "nutritionist" and "dietitian" together;
+searchers use both words, and the "Dn." title supports both.
 
 ## Blog article targets
 
@@ -49,10 +48,9 @@ using both words.
    Competitive health queries are often won by pages of 1,200–2,000 words,
    so the PCOS, diabetes and weight-loss articles are the best ones to grow
    next. The nutritionist should review all medical wording.
-2. **Pakistan-specific articles** (these topics are already in
-   `contentClusters` but no articles exist yet): Pakistani diet plan for
-   weight loss with roti and rice, PCOS diet plan Pakistan, diabetes diet
-   chart in Urdu/English, desi breakfast for weight loss.
+2. **Cultural food-plan articles** (topics in `contentClusters`): weight loss
+   with roti, rice and curry; PCOS with South Asian meals; Mediterranean and
+   Middle Eastern meal plans; halal and vegetarian plans.
 3. **Comparison and decision queries:** dietitian vs nutritionist, online
    vs in-clinic dietitian, how to choose an online dietitian.
 

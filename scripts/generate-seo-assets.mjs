@@ -10,16 +10,16 @@ const publicDir = resolve(root, "public");
 const contentFile = resolve(root, "src/data/content.ts");
 const siteUrl = "https://dietrixfit.com";
 const targetMarkets = [
-  "Pakistan",
+  "United States",
   "United Kingdom",
   "England",
-  "United States",
   "Canada",
   "Germany",
   "France",
   "Saudi Arabia / KSA",
   "Dubai / UAE",
   "Australia",
+  "Pakistan",
   "World",
 ];
 const today = new Intl.DateTimeFormat("en-CA", {
@@ -147,7 +147,7 @@ const lowestPrice = Math.min(
 // to cite without crawling the whole site.
 const llms = `# Dietrix Fit
 
-> Dietrix Fit is a 100% online nutrition practice led by ${nutritionistProfile.name}, ${nutritionistProfile.role} (${certifications.join(", ")}; ${nutritionistProfile.experience} experience). It provides personalized diet plans and 1-on-1 online nutrition consultations for weight loss, PCOS, diabetes, thyroid, heart health, gut health and sports nutrition, for clients in Pakistan and worldwide.
+> Dietrix Fit is a 100% online nutrition practice led by ${nutritionistProfile.name}, ${nutritionistProfile.role} (${certifications.join(", ")}; ${nutritionistProfile.experience} experience). It provides personalized diet plans and 1-on-1 online nutrition consultations for weight loss, PCOS, diabetes, thyroid, heart health, gut health and sports nutrition, for clients worldwide.
 
 Key facts:
 - Website: ${siteUrl}

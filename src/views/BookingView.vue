@@ -113,7 +113,7 @@ const careFeatures = [
   {
     code: "04",
     title: "Global access",
-    desc: "Flexible online booking for clients in Pakistan, UK, USA, Canada, UAE, KSA, Europe and Australia.",
+    desc: "Flexible online booking for clients worldwide, including the USA, UK, Canada, Europe, UAE, KSA, Australia and Pakistan.",
   },
 ];
 

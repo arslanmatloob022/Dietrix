@@ -24,9 +24,8 @@ export const pageSeo: Record<PageSeoKey, PageSeo> = {
       "1-on-1 online diet plans from certified clinical nutritionist Dn. Rimsha Naseer. 1,800+ clients coached in 14+ countries. Plans from $99 (one-time).",
     path: "/",
     keywords: [
-      "online dietitian Pakistan",
+      "online dietitian",
       "online nutritionist consultation",
-      "online nutritionist Pakistan",
       "online nutritionist USA",
       "online nutritionist UK",
       "online nutritionist Canada",
@@ -35,7 +34,6 @@ export const pageSeo: Record<PageSeoKey, PageSeo> = {
       "online nutritionist KSA",
       "online nutritionist Dubai",
       "online nutritionist Australia",
-      "nutritionist in Pakistan online",
       "custom diet plan",
       "nutritionist online global",
       "personalized diet plan",
@@ -67,7 +65,6 @@ export const pageSeo: Record<PageSeoKey, PageSeo> = {
     path: "/services",
     keywords: [
       "custom diet plan for weight loss",
-      "diet plan Pakistan",
       "custom diet plan USA",
       "diet plan UK clients",
       "online diet plan England",
@@ -77,7 +74,6 @@ export const pageSeo: Record<PageSeoKey, PageSeo> = {
       "diet plan Saudi Arabia",
       "custom diet plan Dubai",
       "custom diet plan Australia",
-      "Pakistani diet plan for weight loss",
       "diet plan for PCOS",
       "meal plan for diabetes",
       "online nutrition services",
@@ -90,7 +86,6 @@ export const pageSeo: Record<PageSeoKey, PageSeo> = {
     path: "/booking",
     keywords: [
       "book nutrition consultation online",
-      "book nutritionist Pakistan online",
       "book online nutritionist USA",
       "book online nutritionist UK",
       "book online nutritionist Canada",
@@ -107,11 +102,9 @@ export const pageSeo: Record<PageSeoKey, PageSeo> = {
     path: "/blog",
     keywords: [
       "nutrition blog",
-      "Pakistan nutrition blog",
       "global nutrition blog",
       "online nutritionist USA blog",
       "online nutritionist UK blog",
-      "Pakistani diet plan",
       "weight loss diet plan",
       "PCOS diet plan",
       "fitness nutrition tips",
@@ -135,7 +128,6 @@ export const pageSeo: Record<PageSeoKey, PageSeo> = {
     path: "/contact",
     keywords: [
       "contact online nutritionist",
-      "contact nutritionist Pakistan",
       "contact online nutritionist USA",
       "contact online nutritionist UK",
       "contact nutritionist Dubai",

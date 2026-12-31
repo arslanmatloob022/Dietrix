@@ -222,11 +222,11 @@ const marketSupportNotes = [
     <section class="container market-panel reveal">
       <div class="market-copy">
         <p class="eyebrow">International Clients</p>
-        <h2>Online nutrition support across your target countries</h2>
+        <h2>Online nutrition support wherever you live</h2>
         <p>
-          Dietrix Fit is positioned for clients searching from Pakistan,
-          the UK, England, USA, Canada, Germany, France, KSA, Dubai, UAE and
-          Australia, with remote consultation and personalized diet planning.
+          Dietrix Fit works with clients worldwide, including the USA, UK,
+          Canada, Australia, Germany, France, KSA, Dubai, UAE and Pakistan,
+          with remote consultation and personalized diet planning.
         </p>
         <ul>
           <li v-for="note in marketSupportNotes" :key="note">{{ note }}</li>
