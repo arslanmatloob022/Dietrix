@@ -15,7 +15,7 @@
   </url>
   <url>
     <loc>https://dietrixfit.com/booking</loc>
-    <lastmod>2026-09-22</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -39,7 +39,7 @@
   </url>
   <url>
     <loc>https://dietrixfit.com/contact</loc>
-    <lastmod>2026-09-22</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -131,6 +131,42 @@
     <priority>0.78</priority>
     <image:image>
       <image:loc>https://images.unsplash.com/photo-1467453678174-768ec283a940?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dietrixfit.com/blog/how-to-choose-an-online-nutritionist</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.78</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1651008376811-b90baee60c1f?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dietrixfit.com/blog/dietitian-vs-nutritionist-differences</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.78</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1543352634-a1c51d9f1fa7?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dietrixfit.com/blog/mediterranean-diet-for-weight-loss-meal-plan</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.78</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dietrixfit.com/blog/intermittent-fasting-for-weight-loss-guide</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.78</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
     </image:image>
   </url>
 </urlset>

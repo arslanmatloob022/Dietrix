@@ -1561,4 +1561,398 @@ export const blogPosts: BlogPost[] = [
             { label: 'Read: sports nutrition for strength training', to: '/blog/sports-nutrition-basics-for-strength-training-and-recovery' },
         ],
     },
+    {
+        slug: 'how-to-choose-an-online-nutritionist',
+        title: 'How to Choose an Online Nutritionist: 10 Questions to Ask Before You Book',
+        seoTitle: 'Choosing an Online Nutritionist: 10 Questions | Dietrix Fit',
+        seoDescription:
+            'Choosing an online nutritionist or dietitian? Ask these 10 questions about credentials, experience, support and red flags before you book a consultation.',
+        category: 'Diet Plans',
+        excerpt:
+            'Online nutrition coaching lets you work with an expert from any country, but quality varies widely. These questions help you choose with confidence.',
+        publishedAt: '2026-12-31',
+        readTime: '4 min read',
+        heroImage:
+            'https://images.unsplash.com/photo-1651008376811-b90baee60c1f?auto=format&fit=crop&w=1200&q=80',
+        sections: [
+            {
+                heading: 'Why Online Nutrition Coaching Works for People Everywhere',
+                paragraphs: [
+                    'Online coaching removes the biggest barrier to expert nutrition advice: location. Whether you live in London, Toronto, Dubai or Sydney, you can work with a qualified professional through video calls, messages and shared meal plans, without travel or waiting rooms.',
+                    'Remote coaching also fits busy schedules and frequent travel. Because most of the work happens between sessions, through food logs, check-ins and plan adjustments, it can be as effective as in-person care for goals like weight loss, PCOS, diabetes support and better eating habits.',
+                ],
+            },
+            {
+                heading: '1. What Are Your Qualifications?',
+                subheading: 'Credentials come first',
+                paragraphs: [
+                    'Ask what degree and certifications the nutritionist holds, where they trained, and whether they belong to a professional body. A qualified practitioner will answer clearly and will not be offended by the question.',
+                    'Rules for the titles dietitian and nutritionist differ from country to country, so look for a relevant degree in nutrition or dietetics and specific training in the condition you need help with, rather than relying on a title alone.',
+                ],
+            },
+            {
+                heading: '2. Have You Helped People With My Goal or Condition?',
+                paragraphs: [
+                    'Weight loss, PCOS, type 2 diabetes, thyroid conditions and sports performance each need different knowledge. Ask how many clients with your situation they have worked with and what a typical plan looks like.',
+                    'If you have a medical condition, ask how they work alongside your doctor. A good nutritionist supports your medical treatment and knows when to refer you back to a physician.',
+                ],
+            },
+            {
+                heading: '3 to 6. Questions About the Plan and Support',
+                paragraphs: [
+                    'Ask how the plan is personalized: will it reflect your culture, budget, cooking skills and schedule, or is it a template? Ask what is included, such as consultations, meal plans, grocery guidance and progress reviews.',
+                    'Ask how often you will have check-ins and how you can reach them between sessions, for example by email, chat or WhatsApp. Ask how progress is measured beyond the scale, such as waist measurement, energy, cycles, lab results or strength.',
+                    'Finally, ask what happens if the plan is not working. Regular adjustments based on your real results are what separate coaching from a downloaded diet.',
+                ],
+            },
+            {
+                heading: '7 to 10. Practical Questions for International Clients',
+                paragraphs: [
+                    'Ask which time zones they cover, how scheduling works, what currency prices are in and what the total cost is for the length of support you need. Clear pricing up front avoids surprises.',
+                    'Ask whether they can adapt plans to the food available where you live, whether that is a supermarket in the UK, a souk in the Gulf or a family kitchen cooking South Asian meals. A global practice should be comfortable with many food cultures.',
+                    'Ask about privacy: how your health information and food logs are stored and who can see them.',
+                ],
+            },
+            {
+                heading: 'Red Flags to Watch For',
+                paragraphs: [
+                    'Be cautious of anyone promising very fast weight loss, guaranteed results, detoxes or cleanses, or plans that cut out whole food groups without a medical reason.',
+                    'Be wary if the main recommendation is a supplement or product the coach sells. Evidence-based nutrition is built on food, habits and follow-up, with supplements only where there is a clear need.',
+                    'A professional will also tell you when something is outside their scope, such as symptoms that need a medical diagnosis.',
+                ],
+            },
+            {
+                heading: 'What to Prepare Before Your First Consultation',
+                paragraphs: [
+                    'Write down your main goal, your current weight and waist measurement if you know them, any diagnosed conditions, medications and supplements, and recent blood test results.',
+                    'Keep a simple food and drink diary for three to seven days before the call, including timings. This helps the nutritionist understand your real routine and personalize your plan from the first session.',
+                ],
+            },
+        ],
+        articleFaqs: [
+            {
+                id: 'how-to-choose-an-online-nutritionist-faq-1',
+                question: 'Is online nutrition coaching as effective as seeing someone in person?',
+                answer: 'For most goals, such as weight loss, PCOS, diabetes support and healthier eating, online coaching can work as well as in-person care because the key ingredients, a personalized plan and regular follow-up, are the same.',
+            },
+            {
+                id: 'how-to-choose-an-online-nutritionist-faq-2',
+                question: 'What questions should I ask a nutritionist before booking?',
+                answer: 'Ask about their qualifications, experience with your goal, how the plan is personalized, how often you get check-ins, how progress is measured, the total cost, and how they work with your doctor.',
+            },
+            {
+                id: 'how-to-choose-an-online-nutritionist-faq-3',
+                question: 'Can I work with a nutritionist in another country?',
+                answer: 'Yes. Many people work with an online nutritionist abroad. Check time zones, pricing currency and whether the plan can be adapted to the foods available where you live.',
+            },
+            {
+                id: 'how-to-choose-an-online-nutritionist-faq-4',
+                question: 'What are red flags when choosing a nutritionist?',
+                answer: 'Promises of rapid or guaranteed weight loss, detox plans, cutting out food groups without a reason, and pushing supplements they sell are all warning signs.',
+            },
+            {
+                id: 'how-to-choose-an-online-nutritionist-faq-5',
+                question: 'What should I bring to my first nutrition consultation?',
+                answer: 'Your goals, health conditions, medications, recent blood test results if available, and a three to seven day food diary with meal times.',
+            },
+        ],
+        internalLinks: [
+            { label: 'Compare Dietrix Fit plans and pricing', to: '/services' },
+            { label: 'Book a 1-on-1 online consultation', to: '/booking' },
+            { label: 'Read: dietitian vs nutritionist explained', to: '/blog/dietitian-vs-nutritionist-differences' },
+        ],
+    },
+    {
+        slug: 'dietitian-vs-nutritionist-differences',
+        title: 'Dietitian vs Nutritionist: What Is the Difference and Which Do You Need?',
+        seoTitle: 'Dietitian vs Nutritionist: Key Differences | Dietrix Fit',
+        seoDescription:
+            'Dietitian or nutritionist? Learn how training, regulation and scope differ around the world, and how to choose the right expert for your health goals.',
+        category: 'Diet Plans',
+        excerpt:
+            'The two titles are often used interchangeably, but training and legal protection differ by country. Here is how to tell what you are getting.',
+        publishedAt: '2026-12-31',
+        readTime: '3 min read',
+        heroImage:
+            'https://images.unsplash.com/photo-1543352634-a1c51d9f1fa7?auto=format&fit=crop&w=1200&q=80',
+        sections: [
+            {
+                heading: 'The Short Answer',
+                paragraphs: [
+                    'Both dietitians and nutritionists give advice on food and health. The main differences are training, legal regulation and, in some places, the clinical settings they can work in.',
+                    'In many countries, dietitian is a protected title that requires an accredited degree, supervised clinical training and registration. Nutritionist is often less regulated, so qualifications range from a university degree to a short online course.',
+                ],
+            },
+            {
+                heading: 'How the Titles Differ Around the World',
+                subheading: 'Regulation is local',
+                paragraphs: [
+                    'In the United Kingdom, dietitian is a legally protected title, and dietitians must be registered with the Health and Care Professions Council. Nutritionist is not protected by law, although qualified nutritionists can join a voluntary register.',
+                    'In the United States, the registered dietitian (RD or RDN) credential requires an accredited degree, supervised practice and a national exam, while rules for nutritionists vary from state to state.',
+                    'Other countries have their own systems, so the safest approach anywhere is to ask about the specific degree, clinical training and professional registration rather than relying on the title.',
+                ],
+            },
+            {
+                heading: 'What Each Professional Typically Does',
+                paragraphs: [
+                    'Dietitians are commonly trained to provide medical nutrition therapy, for example for diabetes, kidney disease, digestive disorders or tube feeding, and many work in hospitals and clinics.',
+                    'Qualified nutritionists often focus on prevention, weight management, sports nutrition and healthy eating habits. Many clinical nutritionists with postgraduate training also support conditions such as PCOS, type 2 diabetes and thyroid health alongside a doctor.',
+                ],
+            },
+            {
+                heading: 'Which One Do You Need?',
+                paragraphs: [
+                    'If you have a complex medical condition, are in hospital care, have kidney disease, need specialized feeding or have an eating disorder, look for a registered dietitian or clinical specialist working with your medical team.',
+                    'For weight loss, PCOS, prediabetes or type 2 diabetes management, sports performance or building healthier habits, a well-qualified clinical nutritionist or dietitian can both be a good fit. Experience with your specific goal matters as much as the title.',
+                ],
+            },
+            {
+                heading: 'How to Check Someone\'s Credentials',
+                paragraphs: [
+                    'Ask for their degree, the institution, any postgraduate or specialist training, years of experience and professional memberships. Where a public register exists, you can usually search it by name.',
+                    'Look for evidence-based language. Qualified professionals talk about your history, lab results, habits and gradual change, not miracle foods, detoxes or one-size-fits-all plans.',
+                ],
+            },
+            {
+                heading: 'Why the Online Option Widens Your Choice',
+                paragraphs: [
+                    'Online consultations mean you are no longer limited to experts near you. You can choose a professional for their training and experience with your condition, wherever they are based.',
+                    'The same checks apply online as in person: ask about credentials, how the plan is personalized, how often you will have follow-ups and how they coordinate with your doctor.',
+                ],
+            },
+        ],
+        articleFaqs: [
+            {
+                id: 'dietitian-vs-nutritionist-differences-faq-1',
+                question: 'Is a dietitian better than a nutritionist?',
+                answer: 'Not automatically. Dietitians usually have regulated clinical training, while nutritionists\' training varies. For many goals, the person\'s qualifications and experience with your condition matter more than the title.',
+            },
+            {
+                id: 'dietitian-vs-nutritionist-differences-faq-2',
+                question: 'Can a nutritionist help with medical conditions?',
+                answer: 'A qualified clinical nutritionist can support conditions such as PCOS, type 2 diabetes and thyroid health alongside your doctor. Complex or acute conditions are usually best handled by a registered dietitian within a medical team.',
+            },
+            {
+                id: 'dietitian-vs-nutritionist-differences-faq-3',
+                question: 'Is nutritionist a protected title?',
+                answer: 'It depends on the country. In the UK, dietitian is protected by law but nutritionist is not. In the US, rules for nutritionists vary by state.',
+            },
+            {
+                id: 'dietitian-vs-nutritionist-differences-faq-4',
+                question: 'How do I know if a nutritionist is qualified?',
+                answer: 'Ask about their degree, specialist training, experience and professional registration, and check public registers where they exist.',
+            },
+            {
+                id: 'dietitian-vs-nutritionist-differences-faq-5',
+                question: 'Can I see a dietitian or nutritionist online?',
+                answer: 'Yes. Online consultations let you choose an expert based on their experience with your goal, wherever you live.',
+            },
+        ],
+        internalLinks: [
+            { label: 'Meet our certified clinical nutritionist', to: '/about' },
+            { label: 'Book an online consultation', to: '/booking' },
+            { label: 'Read: how to choose an online nutritionist', to: '/blog/how-to-choose-an-online-nutritionist' },
+        ],
+    },
+    {
+        slug: 'mediterranean-diet-for-weight-loss-meal-plan',
+        title: 'Mediterranean Diet for Weight Loss: A Simple Meal Plan for Beginners',
+        seoTitle: 'Mediterranean Diet for Weight Loss: Meal Plan | Dietrix Fit',
+        seoDescription:
+            'How to use the Mediterranean diet for weight loss: what to eat, portion tips, a 1-day meal plan, common mistakes and how to adapt it to any food culture.',
+        category: 'Weight Loss',
+        excerpt:
+            'The Mediterranean diet is one of the most researched eating patterns in the world. With the right portions, it can also support steady weight loss.',
+        publishedAt: '2026-12-31',
+        readTime: '3 min read',
+        heroImage:
+            'https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?auto=format&fit=crop&w=1200&q=80',
+        sections: [
+            {
+                heading: 'What the Mediterranean Diet Is',
+                paragraphs: [
+                    'The Mediterranean diet is an eating pattern based on vegetables, fruit, legumes, whole grains, nuts, seeds, olive oil, fish and moderate amounts of dairy, with less red meat, processed food and added sugar.',
+                    'It is consistently linked in research with lower cardiovascular risk and better long-term health, which is why it is recommended by many health organizations around the world. It is a pattern, not a strict set of rules.',
+                ],
+            },
+            {
+                heading: 'Can It Help You Lose Weight?',
+                subheading: 'Calories still count',
+                paragraphs: [
+                    'The Mediterranean diet supports weight loss because it is rich in fiber and protein, which keep you full, and low in ultra-processed foods. But it is not automatically low in calories.',
+                    'Olive oil, nuts, cheese and bread are healthy but energy-dense. A tablespoon of olive oil has roughly 120 calories, so measuring oil and nut portions is often the difference between maintaining and losing weight.',
+                ],
+            },
+            {
+                heading: 'Build a Mediterranean Weight Loss Plate',
+                paragraphs: [
+                    'Fill half the plate with vegetables or salad, a quarter with a lean protein such as fish, chicken, eggs, beans or lentils, and a quarter with whole grains like bulgur, brown rice, whole-wheat pasta or bread.',
+                    'Add one measured portion of healthy fat, such as a tablespoon of olive oil, a small handful of nuts or a few olives. Season generously with herbs, lemon, garlic and spices.',
+                ],
+            },
+            {
+                heading: 'A One-Day Mediterranean Meal Plan',
+                paragraphs: [
+                    'Breakfast: Greek yogurt with berries, a spoon of oats and a few chopped walnuts. Lunch: a large salad with chickpeas, tomatoes, cucumber, feta, olives and a measured olive oil and lemon dressing, with one small whole-grain pita.',
+                    'Snack: an apple or orange with a small handful of almonds. Dinner: grilled fish or chicken with roasted vegetables and a portion of bulgur or brown rice, or a lentil and vegetable stew.',
+                    'Drink water most of the time. Traditional Mediterranean eating can include wine, but alcohol adds calories and is not needed for the health benefits.',
+                ],
+            },
+            {
+                heading: 'Adapting It to Your Food Culture',
+                paragraphs: [
+                    'You do not need to eat Greek or Italian food. The same principles work with Middle Eastern dishes such as hummus, tabbouleh and grilled kebabs, South Asian meals built on daal, sabzi and grilled tikka, or Latin American beans, vegetables and grilled fish.',
+                    'Focus on the structure: plenty of plants and legumes, a lean protein, whole grains, and a measured amount of a healthy oil.',
+                ],
+            },
+            {
+                heading: 'Common Mistakes',
+                paragraphs: [
+                    'Pouring olive oil freely, eating large amounts of bread, cheese and nuts, and treating pasta or pizza as everyday Mediterranean food can stall weight loss.',
+                    'Another mistake is focusing on single superfoods. The benefits come from the whole pattern followed consistently over months, not from adding olive oil to an otherwise unchanged diet.',
+                ],
+            },
+            {
+                heading: 'Who Should Get Personal Advice',
+                paragraphs: [
+                    'If you have diabetes, kidney disease, high blood pressure or take blood-thinning medication, ask your doctor or nutritionist how to adapt portions, sodium and foods such as leafy greens to your treatment.',
+                    'A personalized plan can set your calorie and protein targets and turn the Mediterranean pattern into meals that fit your schedule and preferences.',
+                ],
+            },
+        ],
+        articleFaqs: [
+            {
+                id: 'mediterranean-diet-for-weight-loss-meal-plan-faq-1',
+                question: 'Is the Mediterranean diet good for weight loss?',
+                answer: 'It can be, because it is high in fiber and protein and low in processed food. Portions of olive oil, nuts, cheese and bread still need to fit your calorie target.',
+            },
+            {
+                id: 'mediterranean-diet-for-weight-loss-meal-plan-faq-2',
+                question: 'What do you eat on a Mediterranean diet?',
+                answer: 'Mainly vegetables, fruit, legumes, whole grains, nuts, seeds, olive oil and fish, with moderate dairy and less red meat, processed food and added sugar.',
+            },
+            {
+                id: 'mediterranean-diet-for-weight-loss-meal-plan-faq-3',
+                question: 'How much olive oil should I use for weight loss?',
+                answer: 'Many people do well with one to two measured tablespoons a day, since each tablespoon has about 120 calories.',
+            },
+            {
+                id: 'mediterranean-diet-for-weight-loss-meal-plan-faq-4',
+                question: 'Can I follow the Mediterranean diet with South Asian or Middle Eastern food?',
+                answer: 'Yes. The principles of plants, legumes, lean protein, whole grains and healthy oils work with almost any cuisine.',
+            },
+            {
+                id: 'mediterranean-diet-for-weight-loss-meal-plan-faq-5',
+                question: 'Do I need to drink wine on the Mediterranean diet?',
+                answer: 'No. Alcohol is not needed for the health benefits and adds calories that can slow weight loss.',
+            },
+        ],
+        internalLinks: [
+            { label: 'Get a personalized weight loss plan', to: '/services' },
+            { label: 'Book a weight loss consultation', to: '/booking' },
+            { label: 'Read: heart-healthy diet for cholesterol and blood pressure', to: '/blog/heart-healthy-diet-plan-for-cholesterol-and-blood-pressure' },
+        ],
+    },
+    {
+        slug: 'intermittent-fasting-for-weight-loss-guide',
+        title: 'Intermittent Fasting for Weight Loss: Does It Work and Who Should Avoid It?',
+        seoTitle: 'Intermittent Fasting for Weight Loss | Dietrix Fit',
+        seoDescription:
+            'Does intermittent fasting work for weight loss? Compare 16:8 and 5:2, see a sample eating window, common mistakes, and who should not try fasting.',
+        category: 'Weight Loss',
+        excerpt:
+            'Intermittent fasting can help some people eat less without counting every calorie. It is a tool, not magic, and it is not right for everyone.',
+        publishedAt: '2026-12-31',
+        readTime: '4 min read',
+        heroImage:
+            'https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=1200&q=80',
+        sections: [
+            {
+                heading: 'What Intermittent Fasting Is',
+                paragraphs: [
+                    'Intermittent fasting means alternating set periods of eating and fasting. Instead of changing what you eat first, it changes when you eat.',
+                    'The most popular methods are time-restricted eating such as 16:8, where you eat within an eight-hour window each day, and the 5:2 approach, where you eat normally five days a week and much less on two non-consecutive days.',
+                ],
+            },
+            {
+                heading: 'Does It Work for Weight Loss?',
+                subheading: 'It works by helping you eat less',
+                paragraphs: [
+                    'Research generally shows that intermittent fasting leads to weight loss similar to standard daily calorie reduction. Its main advantage is that some people find a shorter eating window easier than counting calories.',
+                    'If the meals inside the eating window are very large or high in processed food, weight loss will not happen. Total intake and food quality still matter.',
+                ],
+            },
+            {
+                heading: 'A Sample 16:8 Day',
+                paragraphs: [
+                    'Eating window 12 pm to 8 pm. First meal: grilled chicken or a lentil bowl with vegetables and a portion of rice or roti. Afternoon snack: Greek yogurt with fruit or a handful of nuts.',
+                    'Last meal: fish, eggs, paneer or tofu with plenty of vegetables and a small portion of whole grains. Outside the window, drink water, black coffee or plain tea.',
+                    'Build each meal around protein and fiber so the fasting hours feel manageable and you keep muscle while losing fat.',
+                ],
+            },
+            {
+                heading: 'How to Start Without Struggling',
+                paragraphs: [
+                    'Begin with a 12-hour overnight fast, for example 8 pm to 8 am, and extend it gradually over a couple of weeks if you feel well.',
+                    'Choose a window that suits your work, family meals and exercise. A schedule you can keep on weekdays and weekends beats a strict one you abandon.',
+                    'Drink enough water, keep sleep regular, and plan your first meal in advance so hunger does not lead to grabbing whatever is nearby.',
+                ],
+            },
+            {
+                heading: 'Common Mistakes',
+                paragraphs: [
+                    'Overeating or choosing mostly snacks and sweets when the window opens is the most common reason intermittent fasting fails.',
+                    'Too little protein across fewer meals can lead to muscle loss. Aim for a solid protein source at each meal and include strength training if you can.',
+                    'Fasting that causes dizziness, headaches, poor sleep or binge eating is a sign the approach needs changing or is not right for you.',
+                ],
+            },
+            {
+                heading: 'Who Should Avoid Intermittent Fasting or Get Medical Advice First',
+                paragraphs: [
+                    'Intermittent fasting is not recommended for pregnant or breastfeeding women, children and teenagers, or anyone with a current or past eating disorder.',
+                    'People with diabetes, especially those taking insulin or sulfonylureas, can experience low blood sugar while fasting. Speak with your doctor before trying it and ask how to adjust your medication.',
+                    'Anyone with a medical condition, who is underweight, or who takes medication that must be taken with food should also get personal advice first.',
+                ],
+            },
+            {
+                heading: 'Is It the Right Approach for You?',
+                paragraphs: [
+                    'Intermittent fasting suits people who prefer fewer, larger meals and are not very hungry in the morning. People who get very hungry, train early or have irregular shifts often do better with regular meals.',
+                    'A nutritionist can help you decide whether fasting fits your health, schedule and goals, or whether another structure will be easier to sustain.',
+                ],
+            },
+        ],
+        articleFaqs: [
+            {
+                id: 'intermittent-fasting-for-weight-loss-guide-faq-1',
+                question: 'Is intermittent fasting good for weight loss?',
+                answer: 'It can help because a shorter eating window often reduces total intake. Studies generally show results similar to standard calorie reduction, so it works best if it suits your routine.',
+            },
+            {
+                id: 'intermittent-fasting-for-weight-loss-guide-faq-2',
+                question: 'What is the best intermittent fasting method for beginners?',
+                answer: 'Many beginners start with a 12-hour overnight fast and gradually move toward a 14:10 or 16:8 eating window if they feel well.',
+            },
+            {
+                id: 'intermittent-fasting-for-weight-loss-guide-faq-3',
+                question: 'Can I drink coffee during intermittent fasting?',
+                answer: 'Black coffee, plain tea and water are usually fine during the fasting hours. Adding milk and sugar breaks the fast.',
+            },
+            {
+                id: 'intermittent-fasting-for-weight-loss-guide-faq-4',
+                question: 'Who should not do intermittent fasting?',
+                answer: 'Pregnant or breastfeeding women, children and teenagers, people with a history of eating disorders, and people taking insulin or sulfonylureas without medical supervision.',
+            },
+            {
+                id: 'intermittent-fasting-for-weight-loss-guide-faq-5',
+                question: 'Will intermittent fasting make me lose muscle?',
+                answer: 'It can if protein is too low. Include protein at every meal and do strength training to protect muscle while losing fat.',
+            },
+        ],
+        internalLinks: [
+            { label: 'Explore weight loss coaching', to: '/services' },
+            { label: 'Book a consultation to find the right approach', to: '/booking' },
+            { label: 'Read: Ramadan nutrition plan for energy and fat loss', to: '/blog/ramadan-nutrition-plan-for-energy-and-fat-loss' },
+        ],
+    },
 ]

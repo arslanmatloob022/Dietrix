@@ -15,6 +15,10 @@
   {"source": "/blog/thyroid-friendly-nutrition-for-hypothyroidism/", "target": "/blog/thyroid-friendly-nutrition-for-hypothyroidism", "status": "301"},
   {"source": "/blog/sports-nutrition-basics-for-strength-training-and-recovery/", "target": "/blog/sports-nutrition-basics-for-strength-training-and-recovery", "status": "301"},
   {"source": "/blog/plant-based-weight-loss-meal-plan-for-beginners/", "target": "/blog/plant-based-weight-loss-meal-plan-for-beginners", "status": "301"},
+  {"source": "/blog/how-to-choose-an-online-nutritionist/", "target": "/blog/how-to-choose-an-online-nutritionist", "status": "301"},
+  {"source": "/blog/dietitian-vs-nutritionist-differences/", "target": "/blog/dietitian-vs-nutritionist-differences", "status": "301"},
+  {"source": "/blog/mediterranean-diet-for-weight-loss-meal-plan/", "target": "/blog/mediterranean-diet-for-weight-loss-meal-plan", "status": "301"},
+  {"source": "/blog/intermittent-fasting-for-weight-loss-guide/", "target": "/blog/intermittent-fasting-for-weight-loss-guide", "status": "301"},
   {"source": "/services", "target": "/services/index.html", "status": "200"},
   {"source": "/booking", "target": "/booking/index.html", "status": "200"},
   {"source": "/blog", "target": "/blog/index.html", "status": "200"},
@@ -31,5 +35,9 @@
   {"source": "/blog/thyroid-friendly-nutrition-for-hypothyroidism", "target": "/blog/thyroid-friendly-nutrition-for-hypothyroidism/index.html", "status": "200"},
   {"source": "/blog/sports-nutrition-basics-for-strength-training-and-recovery", "target": "/blog/sports-nutrition-basics-for-strength-training-and-recovery/index.html", "status": "200"},
   {"source": "/blog/plant-based-weight-loss-meal-plan-for-beginners", "target": "/blog/plant-based-weight-loss-meal-plan-for-beginners/index.html", "status": "200"},
+  {"source": "/blog/how-to-choose-an-online-nutritionist", "target": "/blog/how-to-choose-an-online-nutritionist/index.html", "status": "200"},
+  {"source": "/blog/dietitian-vs-nutritionist-differences", "target": "/blog/dietitian-vs-nutritionist-differences/index.html", "status": "200"},
+  {"source": "/blog/mediterranean-diet-for-weight-loss-meal-plan", "target": "/blog/mediterranean-diet-for-weight-loss-meal-plan/index.html", "status": "200"},
+  {"source": "/blog/intermittent-fasting-for-weight-loss-guide", "target": "/blog/intermittent-fasting-for-weight-loss-guide/index.html", "status": "200"},
   {"source": "/<*>", "target": "/404/index.html", "status": "404"}
 ]
