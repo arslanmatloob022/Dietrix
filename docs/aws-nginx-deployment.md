@@ -20,6 +20,23 @@ The production URL policy is:
 
 The reproducible Nginx template is [`deploy/nginx/dietrix.conf`](../deploy/nginx/dietrix.conf).
 
+## Install or update on the server
+
+```bash
+cd /var/www/dietrix
+git pull origin main
+sudo bash deploy/nginx/install.sh
+```
+
+The script checks the build and the TLS certificate, disables any older site
+config that serves dietrixfit.com or is the default server (backed up under
+`/etc/nginx/backup-*`), runs `nginx -t` and rolls back on failure, reloads
+nginx, then tests the URL policy against the server directly.
+
+**Cloudflare:** the SSL/TLS mode must be **Full (strict)**. With "Flexible",
+Cloudflare talks to the origin over HTTP, the origin redirects to HTTPS,
+and the site loops forever. After installing, purge the Cloudflare cache.
+
 ## Build and pre-deployment checks
 
 Use the package manager pinned by the repository:
