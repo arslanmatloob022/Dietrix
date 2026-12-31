@@ -88,6 +88,8 @@ if ! nginx -t; then
 fi
 
 systemctl reload nginx
+# reload is asynchronous: old workers keep answering briefly, so wait before checking.
+sleep 3
 echo "nginx reloaded with $AVAILABLE"
 echo
 
