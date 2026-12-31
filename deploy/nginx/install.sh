@@ -2,14 +2,17 @@
 # Install deploy/nginx/dietrix.conf on the EC2 server and verify it.
 #
 # Run on the server, from the repo checkout:
-#   cd /var/www/dietrix && git pull origin main && sudo bash deploy/nginx/install.sh
+#   cd ~/Dietrix && git pull origin main && sudo bash deploy/nginx/install.sh
+#
+# The site root is this checkout's dist/ folder, wherever the repo lives.
 #
 # What it does:
 #   1. Checks the build output and the dietrixfit.com TLS certificate exist.
 #   2. Drops the retired dietrix.fit HTTPS block if that domain has no
 #      certificate (nginx refuses to start with a missing certificate file).
 #   3. Backs up and disables any other enabled site that serves
-#      dietrixfit.com or is the default server (the old SPA-fallback config).
+#      dietrixfit.com (the old SPA-fallback config). Other sites on the
+#      server, and the default site, are left alone.
 #   4. Installs the config, runs `nginx -t`, and rolls everything back if the
 #      test fails. Only then reloads nginx.
 #   5. Checks the URL policy against this server directly (bypassing
@@ -18,7 +21,7 @@ set -euo pipefail
 
 REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 SRC_CONF="$REPO_DIR/deploy/nginx/dietrix.conf"
-DIST_DIR="/var/www/dietrix/dist"
+DIST_DIR="$REPO_DIR/dist"
 AVAILABLE="/etc/nginx/sites-available/dietrix.conf"
 ENABLED="/etc/nginx/sites-enabled/dietrix.conf"
 BACKUP_DIR="/etc/nginx/backup-$(date +%Y%m%d-%H%M%S)"
@@ -31,7 +34,7 @@ command -v nginx >/dev/null || { echo "nginx is not installed: sudo apt install 
 
 if [ ! -f "$DIST_DIR/index.html" ] || [ ! -f "$DIST_DIR/404/index.html" ]; then
   echo "No built site at $DIST_DIR (expected index.html and 404/index.html)."
-  echo "The config's root is $DIST_DIR; clone the repo to /var/www/dietrix or edit 'root' in dietrix.conf."
+  echo "Run 'pnpm install && pnpm run build' in $REPO_DIR, or check that dist/ is committed and pulled."
   exit 1
 fi
 
@@ -44,7 +47,8 @@ fi
 
 mkdir -p "$BACKUP_DIR"
 TMP_CONF="$(mktemp)"
-cp "$SRC_CONF" "$TMP_CONF"
+# Point root at this checkout instead of the template's /var/www path.
+sed "s#root /var/www/dietrix/dist;#root $DIST_DIR;#" "$SRC_CONF" > "$TMP_CONF"
 
 if [ ! -f "$CERT_OLD" ]; then
   echo "No dietrix.fit certificate: leaving out the retired-domain HTTPS block."
@@ -53,16 +57,16 @@ if [ ! -f "$CERT_OLD" ]; then
     /^server \{/ { buf=$0 "\n"; inblock=1; next }
     inblock { buf=buf $0 "\n"; if ($0 ~ /^\}/) { if (buf !~ /server_name dietrix\.fit www\.dietrix\.fit;/) printf "%s", buf; inblock=0; buf="" } next }
     { print }
-  ' "$SRC_CONF" > "$TMP_CONF"
+  ' "$TMP_CONF" > "$TMP_CONF.stripped" && mv "$TMP_CONF.stripped" "$TMP_CONF"
 fi
 
-# Disable other enabled configs that would clash (same host or default server).
+# Disable other enabled configs that serve the same hosts.
 # Each moved path is recorded so a failed test can put it back exactly.
 : > "$BACKUP_DIR/moved.list"
 for f in /etc/nginx/sites-enabled/* /etc/nginx/conf.d/*.conf; do
   [ -e "$f" ] || [ -L "$f" ] || continue
   [ "$f" = "$ENABLED" ] && continue
-  if grep -qE 'dietrixfit\.com|dietrix\.fit|default_server' "$f" 2>/dev/null; then
+  if grep -qE 'server_name[^;]*(dietrixfit\.com|dietrix\.fit)' "$f" 2>/dev/null; then
     echo "Disabling $f (backup in $BACKUP_DIR)"
     mv "$f" "$BACKUP_DIR/$(basename "$f")"
     echo "$f" >> "$BACKUP_DIR/moved.list"
