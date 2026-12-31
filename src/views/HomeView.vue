@@ -560,13 +560,13 @@ const processSteps = [
         <!-- Left copy -->
         <div class="hero-copy">
           <div class="hero-eyebrow-row">
-            <span class="hero-badge">✦ Certified Online Nutritionist</span>
+            <h1 class="hero-badge"><span aria-hidden="true">✦ </span>Online Nutritionist &amp; Dietitian, Worldwide</h1>
             <span class="live-pill">
               <span class="live-dot"></span>12 active clients
             </span>
           </div>
 
-          <h1 class="hero-h1">
+          <p class="hero-h1">
             Transform Your<br />
             <span class="word-wrap">
               <Transition name="word" mode="out-in">
@@ -576,7 +576,7 @@ const processSteps = [
               </Transition>
             </span><br />
             <span class="hero-h1-muted">with Science</span>
-          </h1>
+          </p>
 
           <p class="hero-sub">
             Evidence-based 1-on-1 nutrition coaching for fat loss, PCOS,
@@ -1203,7 +1203,7 @@ const processSteps = [
 }
 .hero-copy { display: flex; flex-direction: column; gap: 24px; color: white; }
 .hero-eyebrow-row { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
-.hero-badge { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--emerald-300); background: rgba(16,185,129,0.12); border: 1px solid rgba(16,185,129,0.25); padding: 5px 14px; border-radius: 99px; }
+.hero-badge { margin: 0; font-family: inherit; line-height: inherit; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--emerald-300); background: rgba(16,185,129,0.12); border: 1px solid rgba(16,185,129,0.25); padding: 5px 14px; border-radius: 99px; }
 .live-pill { display: inline-flex; align-items: center; gap: 7px; font-size: 0.75rem; font-weight: 600; color: rgba(255,255,255,0.75); background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.14); padding: 5px 13px; border-radius: 99px; }
 .live-dot { width: 7px; height: 7px; border-radius: 50%; background: #22c55e; animation: live-pulse 2s ease-in-out infinite; flex-shrink: 0; }
 

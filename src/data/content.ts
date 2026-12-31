@@ -285,7 +285,7 @@ export const faqs: FaqItem[] = [
         id: 'fq4',
         question: 'How much does online nutrition coaching cost?',
         answer:
-            'Plans start from $119, depending on your goals and the length of support you need. Every plan includes a personalized nutrition plan and ongoing check-ins.',
+            'Plans start from $99 (one-time Starter Reset), depending on your goals and the length of support you need. Every plan includes a personalized nutrition plan and ongoing check-ins.',
     },
     {
         id: 'fq5',
@@ -307,9 +307,9 @@ export const faqs: FaqItem[] = [
     },
     {
         id: 'fq8',
-        question: 'Can I book a consultation from outside Pakistan?',
+        question: 'Can I book a consultation from any country?',
         answer:
-            'Yes. Dietrix Fit coaches clients across 14+ countries, including the USA, UK, Canada, Germany, France, Saudi Arabia, the UAE, and Australia, entirely online.',
+            'Yes. Dietrix Fit is fully online and coaches clients across 14+ countries, including the USA, UK, Canada, Australia, Germany, France, Saudi Arabia, the UAE and Pakistan.',
     },
 ]
 

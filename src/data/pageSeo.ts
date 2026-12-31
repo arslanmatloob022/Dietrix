@@ -19,9 +19,9 @@ export type PageSeo = {
 
 export const pageSeo: Record<PageSeoKey, PageSeo> = {
   home: {
-    title: "Online Dietitian & Nutritionist in Pakistan | Dietrix Fit",
+    title: "Online Nutritionist & Dietitian for Weight Loss, PCOS & Diabetes | Dietrix Fit",
     description:
-      "Personalized online diet plans from certified clinical nutritionist Dn. Rimsha Naseer for weight loss, PCOS and diabetes. Pakistan, UK, USA and worldwide.",
+      "1-on-1 online diet plans from certified clinical nutritionist Dn. Rimsha Naseer. 1,800+ clients coached in 14+ countries. Plans from $99 (one-time).",
     path: "/",
     keywords: [
       "online dietitian Pakistan",

@@ -35,7 +35,7 @@ function botReply(input: string): string {
   const text = input.toLowerCase();
   if (text.includes("weight")) return "Our Weight Loss Accelerator starts from $149. You get a metabolic assessment, weekly check-ins, and custom meal planning. Most clients see results in 4-6 weeks. Ready to book?";
   if (text.includes("pcos") || text.includes("diabetes") || text.includes("thyroid")) return "Yes! We specialize in Medical Nutrition Therapy for PCOS, diabetes, thyroid, and gut conditions. Our clinical protocols use lab-based adjustments tailored to your biomarkers. Want to book a consultation?";
-  if (text.includes("price") || text.includes("cost") || text.includes("pricing")) return "Plans start from $119 (Custom Diet Blueprint) to $249+ for comprehensive medical nutrition therapy. All include personalized meal plans, weekly check-ins, and follow-up support.";
+  if (text.includes("price") || text.includes("cost") || text.includes("pricing")) return "Plans start from $99 (one-time Starter Reset) to $249+ for comprehensive medical nutrition therapy. All include personalized meal plans, weekly check-ins, and follow-up support.";
   if (text.includes("book") || text.includes("appointment") || text.includes("slot")) return "You can book directly on our Booking page — choose your date, share your health goal, and we'll personalize your consultation before you even arrive!";
   return "Great question! I can help with nutrition plans, pricing, and booking. You can also fill in your details below and we'll personally reach out with a tailored recommendation.";
 }
